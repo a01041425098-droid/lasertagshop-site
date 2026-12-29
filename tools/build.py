@@ -74,12 +74,12 @@ PROGRAMS = [
 ]
 
 PHOTO_SLOTS = [
-    ("gallery-01-oworld-team.webp", "대전 오월드점 · 야외 단체전"),
-    ("gallery-02-eunhaeng-indoor.webp", "대전 은행점 · 실내 경기"),
-    ("gallery-03-workshop.webp", "기업 워크숍 · 팀빌딩"),
-    ("gallery-04-birthday.webp", "생일파티 · 키즈 모임"),
-    ("gallery-05-festival.webp", "지자체 축제 체험존"),
-    ("gallery-06-outreach.webp", "학교 출장 수업"),
+    ("gallery-01-oworld-team.webp", "야외 경기장 · 팀 교전"),
+    ("gallery-02-eunhaeng-indoor.webp", "실내 경기장 · 네온 아레나"),
+    ("gallery-03-workshop.webp", "체육관 출장 · 현장 설치"),
+    ("gallery-04-birthday.webp", "어린이 단체 체험"),
+    ("gallery-05-festival.webp", "장비 클로즈업 · 조준"),
+    ("gallery-06-outreach.webp", "실내 경기 · 근접 교전"),
 ]
 HERO_SLOT = ("hero-arena.webp", "대전 오월드점 야외 경기장 단체전", "1600×900")
 
@@ -425,7 +425,13 @@ def program_cards():
 
 
 def gallery_html(light=True):
-    return '<div class="photo-note"><b>경기장 행사 사진은 준비되는 대로 올리겠습니다.</b>지금은 직영 경기장 4곳(대전 오월드·은행, 부산 광안·서면)의 행사·단체·게임 사진을 정리하고 있습니다. 사진이 모이면 이 자리에 바로 겁니다.</div>'
+    out = []
+    for fn, cap in PHOTO_SLOTS:
+        out.append(f'''<figure class="gitem">
+  <img src="assets/img/photos/{e(fn)}" alt="{e(cap)} — 직영 경기장·행사 사진" width="1200" height="800" loading="lazy">
+  <figcaption>{e(cap)}</figcaption>
+</figure>''')
+    return '<div class="gallery">' + "\n".join(out) + '</div>'
 
 
 def safe_cards():
@@ -457,9 +463,9 @@ def build_home():
         for i, (qq, aa) in enumerate(HOME_FAQ)
     )
     hero_slot = f'''<figure class="hero-art">
-  <!-- 실제 경기장 행사 사진 도착 시 assets/img/photos/{HERO_SLOT[0]} ({HERO_SLOT[2]}, WebP)로 교체 -->
+  <!-- 실제 경기장 사진: assets/img/photos/{HERO_SLOT[0]} ({HERO_SLOT[2]}, WebP) -->
   <div class="hero-art-box">
-    <img src="assets/img/hero.svg" alt="레이저태그 조준 표적 연출 일러스트" width="560" height="520">
+    <img src="assets/img/photos/{HERO_SLOT[0]}" alt="야외 레이저태그 경기장 전경 — 장애물이 놓인 인조잔디 경기장(드론 촬영)" width="1600" height="900">
   </div>
 </figure>'''
     quick = [("배터리", "배터리"), ("스마트 수류탄", "스마트 수류탄"), ("QR 세트", "QR"), ("파우치", "파우치"), ("PEQ 배터리케이스", "PEQ")]
@@ -587,7 +593,7 @@ def build_home():
 <section class="sec sec-tight" id="gallery">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">경기장 사진</p><h2>행사·경기 사진</h2><p class="sub">직영 경기장의 행사·단체·게임 사진이 준비되는 대로 올립니다.</p></div>
+      <div><p class="eyebrow">경기장 사진</p><h2>행사·경기 사진</h2><p class="sub">직영 경기장과 출장 행사에서 찍은 실제 사진입니다.</p></div>
       <a class="sec-more" href="arenas.html#gallery">경기장 안내 →</a>
     </div>
     {gallery_html(light=True)}
@@ -1072,7 +1078,7 @@ def build_arenas():
   <div class="blk" id="gallery">
     <div class="blk-h"><span class="no">04</span><h2>행사·경기 사진</h2></div>
     {gallery_html(light=True)}
-    <p class="pd-caption" style="margin-top:10px">직영 경기장의 행사·단체·게임 사진이 준비되는 대로 올립니다.</p>
+    <p class="pd-caption" style="margin-top:10px">직영 경기장과 출장 행사에서 찍은 사진입니다.</p>
   </div>
 
   <div class="blk">

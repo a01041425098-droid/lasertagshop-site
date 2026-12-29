@@ -698,3 +698,13 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.015em}
   .hero-facts-grid{display:grid;grid-template-columns:1fr 1fr}
   .hero-facts b{font-size:14.5px}
 }
+
+/* 2026-12-29 사진 반영 — 실제 경기장 사진 갤러리(6칸) */
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gitem{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.gitem img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#efece2}
+.gitem figcaption{padding:9px 12px;font-size:13px;color:#555;line-height:1.45}
+@media(max-width:899px){
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .gitem figcaption{padding:7px 9px;font-size:12px}
+}
