@@ -55,22 +55,22 @@ ARENAS = [
 ]
 
 BUNDLES = [
-    {"k": "BUNDLE 01", "name": "첫 장비 번들", "for": "처음 경기장을 차리는 경우",
+    {"k": "번들 1", "name": "첫 장비 번들", "for": "처음 경기장을 차리는 경우",
      "items": ["BRX 태그 소총", "BRX 충전 배터리", "QR 코드·리스폰 세트", "그립 커버 · 배럴팁 커버"],
      "note": "구성과 수량은 견적 시 조정합니다."},
-    {"k": "BUNDLE 02", "name": "경기장 운영 번들", "for": "기존 경기장의 소모품 보충",
+    {"k": "번들 2", "name": "경기장 운영 번들", "for": "기존 경기장의 소모품 보충",
      "items": ["BRX 충전 배터리 (예비)", "그립 커버 · 배럴팁 커버", "QR 코드·리스폰 세트", "거점 마커 (비콘)"],
      "note": "경기장 규모(동시 수용 인원)에 맞춰 수량을 잡습니다."},
-    {"k": "BUNDLE 03", "name": "단체·행사 동반 번들", "for": "출장·행사 운영",
+    {"k": "번들 3", "name": "단체·행사 동반 번들", "for": "출장·행사 운영",
      "items": ["출장 3시간 기본 세트 (총 20정 · 스탭 2인 · 장애물 · 음향)", "예비 배터리", "커버 여분", "스마트 수류탄 (선택)"],
      "note": "행사 장소·인원·시간에 맞춰 견적을 안내합니다."},
 ]
 
 PROGRAMS = [
-    {"for": "BIRTHDAY · 생일", "name": "생일·키즈 모임", "desc": "실내 경기장에서 2~4게임 코스로 진행합니다. 인원에 맞춰 팀을 나눕니다.", "meta": "은행점·광안점·서면점 (최대 24~36명)"},
-    {"for": "SCHOOL · 학교·단체", "name": "학교·단체", "desc": "늘봄·방과후·체험학습·수련회. 직영 매장 또는 체육관·강당 출장, 학사 일정에 맞춘 회차형 운영.", "meta": "출장 20인 동시 · 1시간 최대 80명"},
-    {"for": "WORKSHOP · 기업", "name": "기업 워크숍·팀빌딩", "desc": "20~40명 단위 팀 대항전. 장비·스탭·음향까지 갖춘 출장 세트로 진행합니다.", "meta": "출장 세트 · 스탭 2인"},
-    {"for": "FESTIVAL · 지자체", "name": "지자체 축제·체험존", "desc": "하루 300명 이상 규모의 회전 운영 경험이 있습니다. 체험존 구성은 현장 조건에 맞춰 상담합니다.", "meta": "회전 운영 · 현장 상담"},
+    {"for": "생일·키즈", "name": "생일·키즈 모임", "desc": "실내 경기장에서 2~4게임 코스로 진행합니다. 인원에 맞춰 팀을 나눕니다.", "meta": "은행점·광안점·서면점 (최대 24~36명)"},
+    {"for": "학교·단체", "name": "학교·단체", "desc": "늘봄·방과후·체험학습·수련회. 직영 매장 또는 체육관·강당 출장, 학사 일정에 맞춘 회차형 운영.", "meta": "출장 20인 동시 · 1시간 최대 80명"},
+    {"for": "기업 워크숍", "name": "기업 워크숍·팀빌딩", "desc": "20~40명 단위 팀 대항전. 장비·스탭·음향까지 갖춘 출장 세트로 진행합니다.", "meta": "출장 세트 · 스탭 2인"},
+    {"for": "지자체 축제", "name": "지자체 축제·체험존", "desc": "하루 300명 이상 규모의 회전 운영 경험이 있습니다. 체험존 구성은 현장 조건에 맞춰 상담합니다.", "meta": "회전 운영 · 현장 상담"},
 ]
 
 PHOTO_SLOTS = [
@@ -197,11 +197,11 @@ def head(title, desc, depth, path, nodes=None, keywords=None, og_image=None, og_
 <meta name="description" content="{e(desc)}">
 {kws}
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#10151a">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="{BASE}{path}">
 <link rel="icon" href="{u(depth, "assets/img/favicon.svg")}" type="image/svg+xml">
 <link rel="preload" href="{u(depth, "assets/fonts/Pretendard-Regular.woff2")}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{u(depth, "assets/fonts/Pretendard-Black.woff2")}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{u(depth, "assets/fonts/Pretendard-Bold.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{u(depth, "assets/css/style.css")}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{e(SITE_NAME)}">
@@ -224,7 +224,7 @@ def head(title, desc, depth, path, nodes=None, keywords=None, og_image=None, og_
 def brand_mark(depth):
     return f'''<a class="brand" href="{u(depth, "index.html")}" aria-label="{SITE_NAME} 홈">
 <span><img class="brand-img" src="{u(depth, "assets/img/favicon.svg")}" alt="" width="34" height="34"></span>
-<span class="brand-txt"><span class="brand-name">{SITE_NAME}</span><span class="brand-sub">LASER TAG ACCESSORY</span></span>
+<span class="brand-txt"><span class="brand-name">{SITE_NAME}</span><span class="brand-sub">레이저태그 전용 액세서리</span></span>
 </a>'''
 
 
@@ -234,7 +234,7 @@ def header(active, depth):
     cats = "\n".join(
         f'<li><a{cls(c["slug"])} href="{u(depth, "c/" + c["slug"] + ".html")}">{e(c["name"])}</a></li>' for c in CATS
     )
-    return f'''<div class="topbar"><div class="wrap"><i></i><span><b>비공개 미리보기</b> — 상품·가격 준비 중이라 검색에는 노출되지 않습니다.</span></div></div>
+    return f'''<div class="topbar"><div class="wrap"><span>지금은 미리보기 중입니다 — 가격과 주문은 정리되는 대로 엽니다. 그동안은 전화·이메일 문의만 받습니다.</span></div></div>
 <header class="site-head">
   <div class="wrap head-main">
     {brand_mark(depth)}
@@ -282,11 +282,11 @@ def drawer(depth):
     <nav class="drawer-menu" aria-label="모바일 메뉴">
       <a href="{u(depth, "shop/index.html")}"><span>전체상품</span><small>{len(PRODUCTS)}</small></a>
       {cats}
-      <a href="{u(depth, "arenas.html")}"><span>경기장·번들·코스</span><small>4 ARENAS</small></a>
-      <a href="{u(depth, "brands.html")}"><span>브랜드관</span><small>BRANDS</small></a>
-      <a href="{u(depth, "guides/index.html")}"><span>가이드</span><small>GUIDE</small></a>
-      <a href="{u(depth, "safety.html")}"><span>안전 체크리스트</span><small>SAFETY</small></a>
-      <a href="{u(depth, "bulk.html")}"><span>공동구매·도매·입점 문의</span><small>BULK</small></a>
+      <a href="{u(depth, "arenas.html")}"><span>경기장·번들·코스</span><small>4곳</small></a>
+      <a href="{u(depth, "brands.html")}"><span>브랜드관</span><small>브랜드</small></a>
+      <a href="{u(depth, "guides/index.html")}"><span>가이드</span><small>가이드</small></a>
+      <a href="{u(depth, "safety.html")}"><span>안전 체크리스트</span><small>안전</small></a>
+      <a href="{u(depth, "bulk.html")}"><span>공동구매·도매·입점 문의</span><small>문의</small></a>
     </nav>
     <div class="drawer-foot">
       <a class="btn btn-dark" href="tel:{TEL}">{IC_TEL} 전화 문의 {TEL}</a>
@@ -307,20 +307,21 @@ def footer(depth):
         {brand_mark(depth)}
         <p>레이저태그 전용 장비·충전 소모품·게임 확장 액세서리. 직영 경기장 4곳(대전 오월드·은행, 부산 광안·서면)을 직접 운영하는 {COMPANY}가 현장에서 먼저 써 보고 고릅니다.</p>
       </div>
-      <div><h4>SHOP</h4><ul><li><a href="{u(depth, "shop/index.html")}">전체상품</a></li>{cats}</ul></div>
-      <div><h4>MENU</h4><ul>
+      <div><h4>쇼핑</h4><ul><li><a href="{u(depth, "shop/index.html")}">전체상품</a></li>{cats}</ul></div>
+      <div><h4>메뉴</h4><ul>
         <li><a href="{u(depth, "arenas.html")}">경기장·번들·코스</a></li>
         <li><a href="{u(depth, "brands.html")}">브랜드관</a></li>
         <li><a href="{u(depth, "guides/index.html")}">가이드</a></li>
         <li><a href="{u(depth, "safety.html")}">안전 체크리스트</a></li>
         <li><a href="{u(depth, "bulk.html")}">공동구매·도매·입점</a></li>
       </ul></div>
-      <div class="foot-info"><h4>CONTACT</h4>
+      <div class="foot-info"><h4>연락처</h4>
         <p><a class="foot-tel" href="tel:{TEL}">{TEL}</a></p>
         <p>{COMPANY}<br>{ADDR}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
       </div>
     </div>
-    <p class="foot-note">비공개 미리보기 — 상품·가격이 확정되기 전에는 검색 노출과 외부 홍보를 하지 않습니다. 모든 상품 이미지는 연출용 일러스트로 실제 상품과 다를 수 있습니다.</p>
+    <p class="foot-biz"><b>사업자 정보</b> — {COMPANY} · 대표 김대현 · 사업자등록번호 314-81-99639 · 통신판매업 신고번호 [확인 후 기입] · {ADDR} · {TEL} · {EMAIL}</p>
+    <p class="foot-note">미리보기 중입니다 — 상품·가격이 확정되기 전에는 검색 노출과 외부 홍보를 하지 않습니다. 모든 상품 이미지는 연출용 일러스트로 실제 상품과 다를 수 있습니다.</p>
     <div class="foot-bottom"><span>© 2026 {COMPANY} · {SITE_NAME}</span><span>가격 문의 · 공동구매 · 도매 · 입점</span></div>
   </div>
 </footer>
@@ -356,12 +357,11 @@ def save(path, content):
 
 # ----------------------------------------------------------------------------- components
 def pcard(p, depth):
-    ref = ("원천사 참고 US$" + p["usd"]) if p["usd"] else "공급가 확인 중"
+    ref = ("원천사 참고가 US$" + p["usd"] + " · 판매가 아님") if p["usd"] else "공급가 확인 중"
     hay = " ".join([p["name"], p["sub"], p["brand"], CAT[p["cat"]]["name"], " ".join(p.get("keywords", []))])
     return f'''<article class="pc" data-cat="{p["cat"]}" data-q="{e(hay)}">
   <a class="pc-art" href="{u(depth, "p/" + p["slug"] + ".html")}" aria-label="{e(p["name"])} 상세">
     <img src="{u(depth, "assets/img/p/" + p["slug"] + ".svg")}" alt="{e(p["name"])} 연출용 일러스트" width="480" height="360" loading="lazy">
-    <span class="img-note">{DESC_NOTE}</span>
   </a>
   <div class="pc-body">
     <span class="pc-cat">{e(CAT[p["cat"]]["name"])}</span>
@@ -369,7 +369,7 @@ def pcard(p, depth):
     <p class="pc-sub">{e(p["sub"])}</p>
     <div class="pc-foot">
       <div class="pc-price"><strong>{e(p["price"])}</strong><span>{e(ref)}</span></div>
-      <a class="pc-go" href="{u(depth, "p/" + p["slug"] + ".html")}" aria-label="{e(p["name"])} 자세히 보기">→</a>
+      <a class="pc-go" href="{u(depth, "p/" + p["slug"] + ".html")}" aria-label="{e(p["name"])} 자세히 보기">문의</a>
     </div>
   </div>
 </article>'''
@@ -378,7 +378,7 @@ def pcard(p, depth):
 def cat_card(c, depth):
     n = sum(1 for p in PRODUCTS if p["cat"] == c["slug"])
     return f'''<a class="catcard" href="{u(depth, "c/" + c["slug"] + ".html")}">
-  <span class="catcard-art"><img src="{u(depth, "assets/img/cat/" + c["slug"] + ".svg")}" alt="{e(c["name"])} 연출용 일러스트" width="480" height="360" loading="lazy"><span class="img-note">{DESC_NOTE}</span></span>
+  <span class="catcard-art"><img src="{u(depth, "assets/img/cat/" + c["slug"] + ".svg")}" alt="{e(c["name"])} 연출용 일러스트" width="480" height="360" loading="lazy"></span>
   <span class="catcard-body"><strong>{e(c["name"])}</strong><span>{e(c["desc"])}</span><em>품목 {n}종 보기 →</em></span>
 </a>'''
 
@@ -425,23 +425,14 @@ def program_cards():
 
 
 def gallery_html(light=True):
-    out = []
-    for fn, cap in PHOTO_SLOTS:
-        out.append(f'''<div class="photo-slot{ " light" if light else "" }">
-  {IC_CAM}
-  <b>{e(cap)}</b>
-  <span>실제 경기장 사진 준비 중</span>
-  <code>assets/img/photos/{e(fn)}</code>
-  <small>1200×800 · WebP</small>
-</div>''')
-    return '<div class="gallery">' + "\n".join(out) + '</div>'
+    return '<div class="photo-note"><b>경기장 행사 사진은 준비되는 대로 올리겠습니다.</b>지금은 직영 경기장 4곳(대전 오월드·은행, 부산 광안·서면)의 행사·단체·게임 사진을 정리하고 있습니다. 사진이 모이면 이 자리에 바로 겁니다.</div>'
 
 
 def safe_cards():
     return '''<div class="safe3">
-  <article class="scard"><span class="lb">SAFE · 제한 없음</span><h3>총포 모양·발사체 없는 액세서리</h3><p>파우치·벨트·케이스·배터리·패치·커버·백팩. 총포·도검·화약류에 해당하지 않습니다. 조끼는 게임용·코스튬으로만 표기합니다.</p></article>
-  <article class="scard cond"><span class="lb">CONDITIONAL · 조건부</span><h3>에어소프트건은 컬러파트 완구형, 레이저는 KC 1·2급</h3><p>발사체 5.7mm 이상 · 0.2g 이하 · 0.02kgf·m 이하 · 90dB 이하. 레이저 조준기는 KC 안전확인 1·2급(약 1mW 이하)만.</p></article>
-  <article class="scard no"><span class="lb">NO · 취급 안 함</span><h3>모의총포·도검·전자충격기·분사기·개조</h3><p>제조·판매·소지 자체가 처벌 대상일 수 있어 등록하지 않습니다. 컬러파트 제거·성능 개조도 취급하지 않습니다.</p></article>
+  <article class="scard"><span class="lb">제한 없음</span><h3>총포 모양·발사체 없는 액세서리</h3><p>파우치·벨트·케이스·배터리·패치·커버·백팩. 총포·도검·화약류에 해당하지 않습니다. 조끼는 게임용·코스튬으로만 표기합니다.</p></article>
+  <article class="scard cond"><span class="lb">조건부</span><h3>에어소프트건은 컬러파트 완구형, 레이저는 KC 1·2급</h3><p>발사체 5.7mm 이상 · 0.2g 이하 · 0.02kgf·m 이하 · 90dB 이하. 레이저 조준기는 KC 안전확인 1·2급(약 1mW 이하)만.</p></article>
+  <article class="scard no"><span class="lb">취급 안 함</span><h3>모의총포·도검·전자충격기·분사기·개조</h3><p>제조·판매·소지 자체가 처벌 대상일 수 있어 등록하지 않습니다. 컬러파트 제거·성능 개조도 취급하지 않습니다.</p></article>
 </div>'''
 
 
@@ -466,12 +457,10 @@ def build_home():
         for i, (qq, aa) in enumerate(HOME_FAQ)
     )
     hero_slot = f'''<figure class="hero-art">
-  <!-- PHOTO SLOT hero: assets/img/photos/{HERO_SLOT[0]} ({HERO_SLOT[2]}, WebP) — 실제 경기장 행사 사진 도착 시 이 img를 교체 -->
+  <!-- 실제 경기장 행사 사진 도착 시 assets/img/photos/{HERO_SLOT[0]} ({HERO_SLOT[2]}, WebP)로 교체 -->
   <div class="hero-art-box">
     <img src="assets/img/hero.svg" alt="레이저태그 조준 표적 연출 일러스트" width="560" height="520">
-    <span class="img-note">{DESC_NOTE}</span>
   </div>
-  <figcaption class="hero-slotbar"><i></i><span>사진 자리 — 실제 경기장 행사 사진({HERO_SLOT[1]}) 준비 중</span><code>assets/img/photos/{HERO_SLOT[0]} · {HERO_SLOT[2]}</code></figcaption>
 </figure>'''
     quick = [("배터리", "배터리"), ("스마트 수류탄", "스마트 수류탄"), ("QR 세트", "QR"), ("파우치", "파우치"), ("PEQ 배터리케이스", "PEQ")]
     quick_html = "".join(f'<a href="shop/index.html?q={q(t)}">{e(lbl)}</a>' for lbl, t in quick)
@@ -479,9 +468,8 @@ def build_home():
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">LASER TAG ACCESSORY STORE · PREVIEW</p>
-      <h1>경기장에서 먼저 써 보고<br>남긴 <em>레이저태그 전용</em> 액세서리.</h1>
-      <p class="lead">직영 경기장 4곳(대전 오월드·은행, 부산 광안·서면)을 직접 운영하는 팀이 만든 레이저태그 액세서리 스토어입니다. 충전 배터리·QR 세트 같은 소모품부터 스마트 수류탄·반사경 레드닷까지 — 레이저태그에만 쓰는 것만 모았습니다.</p>
+      <h1>경기장을 4곳 운영합니다.<br>거기서 <em>써 보고 남긴 것</em>만 팝니다.</h1>
+      <p class="lead">대전 오월드·은행, 부산 광안·서면에서 레이저태그 경기장을 직접 돌리고 있습니다. 충전 배터리·QR 세트 같은 소모품부터 스마트 수류탄·반사경 레드닷까지, 경기장에서 필요해서 찾아본 것만 모았습니다. 가격은 원가를 확인한 뒤 하나씩 적어 드립니다.</p>
       <form class="hero-search" action="shop/index.html" method="get" role="search">
         <input type="search" name="q" placeholder="찾는 품목 — 배터리, 스마트 수류탄, 파우치" aria-label="상품 검색">
         <button type="submit">검색</button>
@@ -492,10 +480,10 @@ def build_home():
   </div>
   <div class="hero-facts">
     <div class="wrap hero-facts-grid">
-      <div><b>2016</b><span>레이저태그 운영 시작</span></div>
-      <div><b>4곳</b><span>직영 경기장 (대전·부산)</span></div>
-      <div><b>13곳+</b><span>파트너 경기장</span></div>
-      <div><b>{len(PRODUCTS)}종</b><span>액세서리 등록 예정</span></div>
+      <div><b>2016년</b><span>레이저태그 운영 시작</span></div>
+      <div><b>직영 4곳</b><span>대전 오월드·은행 / 부산 광안·서면</span></div>
+      <div><b>파트너 13곳+</b><span>경기장 장비 공급</span></div>
+      <div><b>등록 {len(PRODUCTS)}종</b><span>액세서리 (가격 확인 중)</span></div>
     </div>
   </div>
 </section>
@@ -503,19 +491,20 @@ def build_home():
 <section class="sec" id="cat">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">SHOP BY CATEGORY</p><h2>레이저태그에 쓰는 것만, 6가지</h2><p class="sub">군용 의류나 일상 백팩 대신 경기장에서 실제로 쓰는 품목만 다룹니다.</p></div>
+      <div><p class="eyebrow">카테고리</p><h2>레이저태그에 쓰는 것만, 6가지</h2><p class="sub">군용 의류나 일상 백팩 대신 경기장에서 실제로 쓰는 품목만 다룹니다.</p></div>
       <a class="sec-more" href="shop/index.html">전체상품 {len(PRODUCTS)}종 →</a>
     </div>
     <div class="catgrid">
 {cat_cards}
     </div>
+    <p class="pd-caption" style="margin-top:12px">상품 이미지는 연출용 일러스트입니다. 실제 상품과 다를 수 있습니다.</p>
   </div>
 </section>
 
 <section class="sec sec-tight" id="arenas">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">OUR ARENAS · 직영 경기장</p><h2>파는 것보다 먼저, 우리 경기장에서 써 봅니다</h2><p class="sub">직영 경기장 4곳의 주말 운영에서 먼저 쓰고 버틴 품목만 등록합니다.</p></div>
+      <div><p class="eyebrow">직영 경기장</p><h2>파는 것보다 먼저, 우리 경기장에서 써 봅니다</h2><p class="sub">직영 경기장 4곳의 주말 운영에서 먼저 쓰고 버틴 품목만 등록합니다.</p></div>
       <a class="sec-more" href="arenas.html">번들·코스 보기 →</a>
     </div>
     {arena_cards()}
@@ -526,7 +515,7 @@ def build_home():
 <section class="sec sec-tight" id="bundle">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">BUNDLE · 번들</p><h2>장비 + 액세서리 번들</h2><p class="sub">장비만, 소모품만 따로 사는 것보다 번들로 묶어 드립니다. 구성과 수량은 견적 시 조정합니다.</p></div>
+      <div><p class="eyebrow">번들</p><h2>장비 + 액세서리 번들</h2><p class="sub">장비만, 소모품만 따로 사는 것보다 번들로 묶어 드립니다. 구성과 수량은 견적 시 조정합니다.</p></div>
       <a class="sec-more" href="arenas.html#bundles">번들 자세히 →</a>
     </div>
     {bundle_cards(depth)}
@@ -536,7 +525,7 @@ def build_home():
 <section class="sec sec-tight" id="best">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">BEST · 오픈 전 주목 품목</p><h2>BEST</h2><p class="sub"><span class="honest">판매 실적 집계 전이라 순위가 아닙니다</span></p></div>
+      <div><p class="eyebrow">먼저 보여 드리는 품목</p><h2>경기장에서 먼저 찾는 것</h2><p class="sub"><span class="honest">판매 실적이 쌓이기 전이라 순서에 뜻은 없습니다</span></p></div>
       <a class="sec-more" href="shop/index.html">전체상품 →</a>
     </div>
     <div class="pgrid">
@@ -548,7 +537,7 @@ def build_home():
 <section class="sec sec-tight" id="new">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">NEW · 새로 등록한 품목</p><h2>NEW</h2><p class="sub">2026-12-29 등록 · 가격과 재고는 확인 후 안내합니다.</p></div>
+      <div><p class="eyebrow">새로 올린 품목</p><h2>새로 올린 품목</h2><p class="sub">2026-12-29에 올렸습니다. 가격과 재고는 확인 후 안내드립니다.</p></div>
       <a class="sec-more" href="shop/index.html">전체상품 →</a>
     </div>
     <div class="pgrid">
@@ -560,7 +549,7 @@ def build_home():
 <section class="sec sec-tight" id="brands">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">BRANDS · 브랜드관</p><h2>액세서리를 만드는 브랜드</h2><p class="sub">브랜드별 상품은 순차 입고됩니다. 로고 이미지는 쓰지 않고 이름으로만 안내합니다.</p></div>
+      <div><p class="eyebrow">브랜드</p><h2>액세서리를 만드는 브랜드</h2><p class="sub">브랜드별 상품은 순차 입고됩니다. 로고 이미지는 쓰지 않고 이름으로만 안내합니다.</p></div>
       <a class="sec-more" href="brands.html">브랜드관 →</a>
     </div>
     <div class="brandstrip">
@@ -573,7 +562,7 @@ def build_home():
   <div class="wrap">
     <div class="band">
       <div>
-        <p class="eyebrow">BULK · GROUP · PARTNER</p>
+        <p class="eyebrow">공동구매·도매</p>
         <h2>경기장·학교·단체는 공동구매·도매로</h2>
         <p>10개 단위 공동구매, 파트너 경기장 도매, 브랜드사 입점 문의를 한 창구로 받습니다. 수량과 사용 일정을 남겨 주시면 단위 견적을 안내드립니다.</p>
       </div>
@@ -588,7 +577,7 @@ def build_home():
 <section class="sec sec-tight" id="safety">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">SAFETY · 법규 안전선</p><h2>팔 수 있는 것만 팝니다</h2><p class="sub">등록 전 다섯 단계 체크를 통과한 품목만 올립니다.</p></div>
+      <div><p class="eyebrow">안전</p><h2>팔 수 있는 것만 팝니다</h2><p class="sub">등록 전 다섯 단계 체크를 통과한 품목만 올립니다.</p></div>
       <a class="sec-more" href="safety.html">안전 체크리스트 →</a>
     </div>
     {safe_cards()}
@@ -598,7 +587,7 @@ def build_home():
 <section class="sec sec-tight" id="gallery">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">FIELD GALLERY · 경기장 현장</p><h2>행사·경기 사진</h2><p class="sub">직영 경기장의 행사·단체·게임 사진 자리입니다. 사진이 준비되면 이 자리에 바로 올립니다.</p></div>
+      <div><p class="eyebrow">경기장 사진</p><h2>행사·경기 사진</h2><p class="sub">직영 경기장의 행사·단체·게임 사진이 준비되는 대로 올립니다.</p></div>
       <a class="sec-more" href="arenas.html#gallery">경기장 안내 →</a>
     </div>
     {gallery_html(light=True)}
@@ -608,12 +597,11 @@ def build_home():
 <section class="sec sec-tight" id="reviews">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">REVIEWS · 리뷰</p><h2>리뷰</h2></div>
+      <div><p class="eyebrow">리뷰</p><h2>리뷰</h2></div>
     </div>
     <div class="empty-review">
-      <div class="stars" aria-hidden="true">☆☆☆☆☆</div>
-      <b>아직 리뷰가 없습니다 — 첫 리뷰를 기다리는 중입니다</b>
-      <p>가짜 후기를 만들지 않습니다. 상품 오픈 후 실제 구매자의 후기만 이곳에 쌓입니다.</p>
+      <b>아직 리뷰가 없습니다</b>
+      <p>후기를 지어내지 않습니다. 오픈 후 실제로 구매하신 분의 후기만 이곳에 올립니다.</p>
     </div>
   </div>
 </section>
@@ -621,7 +609,7 @@ def build_home():
 <section class="sec sec-tight" id="guides">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">GUIDE · 가이드</p><h2>사기 전에 읽어 볼 것</h2></div>
+      <div><p class="eyebrow">가이드</p><h2>사기 전에 읽어 볼 것</h2></div>
       <a class="sec-more" href="guides/index.html">가이드 전체 →</a>
     </div>
     <div class="ggrid">
@@ -633,7 +621,7 @@ def build_home():
 <section class="sec sec-tight" id="faq">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">FAQ · 자주 묻는 질문</p><h2>자주 묻는 질문</h2></div>
+      <div><p class="eyebrow">자주 묻는 질문</p><h2>자주 묻는 질문</h2></div>
     </div>
     <div class="faq">
 {faq_html}
@@ -645,7 +633,7 @@ def build_home():
   <div class="wrap">
     <div class="band">
       <div>
-        <p class="eyebrow">CONTACT</p>
+        <p class="eyebrow">문의</p>
         <h2>찾는 품목이 없나요? 품목·수량을 보내주시면 확인 후 회신드립니다.</h2>
         <p>{COMPANY} · {ADDR} · {TEL} · {EMAIL}</p>
       </div>
@@ -685,7 +673,6 @@ def build_shop():
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbar" aria-label="위치"><a href="../index.html">홈</a><span>›</span><b>전체상품</b></nav>
-    <p class="eyebrow">ALL PRODUCTS · PREVIEW</p>
     <h1>전체 상품</h1>
     <p>레이저태그 전용 장비·소모품·게임 확장·택티컬·보호구·표적기. 가격은 원가 확인 후 순차 공개하며, 확인 전에는 ‘가격 문의’로 표시합니다.</p>
   </div>
@@ -730,7 +717,6 @@ def build_category(c):
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbar" aria-label="위치"><a href="../index.html">홈</a><span>›</span><a href="../shop/index.html">전체상품</a><span>›</span><b>{e(c["name"])}</b></nav>
-    <p class="eyebrow">CATEGORY · {e(c["desc"])}</p>
     <h1>{e(c["name"])}</h1>
     <p>{e(c["intro"])}</p>
   </div>
@@ -796,7 +782,7 @@ def build_product(p):
         <h1>{e(p["name"])}</h1>
         <p class="pd-sub">{e(p["sub"])}</p>
         <div class="pricebox">
-          <span class="lbl">PRICE · 판매가</span>
+          <span class="lbl">판매가</span>
           <div class="big">{e(p["price"])}</div>
           <div class="ref">{ref_line}</div>
         </div>
@@ -827,14 +813,13 @@ def build_product(p):
     <div class="blk">
       <div class="blk-h"><span class="no">03</span><h2>리뷰</h2></div>
       <div class="empty-review">
-        <div class="stars" aria-hidden="true">☆☆☆☆☆</div>
-        <b>아직 리뷰가 없습니다 — 첫 리뷰를 기다리는 중입니다</b>
-        <p>가짜 후기를 만들지 않습니다. 상품 오픈 후 실제 구매자의 후기만 이곳에 쌓입니다.</p>
+        <b>아직 리뷰가 없습니다</b>
+        <p>후기를 지어내지 않습니다. 오픈 후 실제로 구매하신 분의 후기만 이곳에 올립니다.</p>
       </div>
     </div>
 
     <div class="related">
-      <div class="sec-head"><div><p class="eyebrow">RELATED · 관련 상품</p><h2>함께 보는 품목</h2></div></div>
+      <div class="sec-head"><div><p class="eyebrow">관련 상품</p><h2>함께 보는 품목</h2></div></div>
       <div class="pgrid">
 {rel_cards}
       </div>
@@ -872,9 +857,9 @@ def build_brands():
     cards = []
     for b in BRANDS:
         cards.append(f'''<article class="bcard" id="b-{b["key"]}">
-  <span class="k">BRAND · {e(b["key"].upper())}</span>
+  <span class="k">{e(b["ko"])}</span>
   <h2>{e(b["name"])}</h2>
-  <span class="ko">{e(b["ko"])} · {e(b["line"])}</span>
+  <span class="ko">{e(b["line"])}</span>
   <p>{e(b["desc"])}</p>
   <em><a href="shop/index.html?q={q(b["name"])}" style="text-decoration:underline">이 브랜드 품목 찾기 →</a></em>
 </article>''')
@@ -882,7 +867,6 @@ def build_brands():
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbar" aria-label="위치"><a href="index.html">홈</a><span>›</span><b>브랜드관</b></nav>
-    <p class="eyebrow">BRANDS · 브랜드관</p>
     <h1>액세서리를 만드는 브랜드</h1>
     <p>레이저태그 액세서리·택티컬 기어를 만드는 브랜드를 소개합니다. 로고 파일 없이 이름으로만 안내하며, 브랜드별 상품은 순차 입고됩니다.</p>
   </div>
@@ -910,16 +894,15 @@ def build_bulk():
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbar" aria-label="위치"><a href="index.html">홈</a><span>›</span><b>공동구매·도매·입점 문의</b></nav>
-    <p class="eyebrow">BULK · GROUP · PARTNER</p>
     <h1>공동구매·도매·입점 문의</h1>
     <p>경기장·학교·단체 공동구매, 파트너 경기장 도매, 브랜드사 입점 문의를 한 창구로 받습니다. 아래 표에 적어 보내주시면 확인 후 회신드립니다.</p>
   </div>
 </section>
 <div class="wrap">
   <div class="safe3" style="margin-top:22px">
-    <article class="scard"><span class="lb">GROUP · 공동구매</span><h3>경기장·학교·단체 공동구매</h3><p>10개 단위 공동구매. 배터리·커버·QR 세트 같은 소모품을 경기장 규모에 맞춰 묶어 드립니다.</p></article>
-    <article class="scard"><span class="lb">WHOLESALE · 도매</span><h3>파트너 경기장·지자체 도매</h3><p>파트너 경기장·지자체·유통을 위한 도매 문의. 수량과 사용 일정에 맞춰 단위 견적을 안내합니다.</p></article>
-    <article class="scard"><span class="lb">PARTNER · 입점</span><h3>브랜드사·제조사 입점</h3><p>레이저태그 액세서리·택티컬 기어 브랜드의 입점 문의. 안전 체크리스트를 통과한 품목만 등록합니다.</p></article>
+    <article class="scard"><span class="lb">공동구매</span><h3>경기장·학교·단체 공동구매</h3><p>10개 단위 공동구매. 배터리·커버·QR 세트 같은 소모품을 경기장 규모에 맞춰 묶어 드립니다.</p></article>
+    <article class="scard"><span class="lb">도매</span><h3>파트너 경기장·지자체 도매</h3><p>파트너 경기장·지자체·유통을 위한 도매 문의. 수량과 사용 일정에 맞춰 단위 견적을 안내합니다.</p></article>
+    <article class="scard"><span class="lb">입점</span><h3>브랜드사·제조사 입점</h3><p>레이저태그 액세서리·택티컬 기어 브랜드의 입점 문의. 안전 체크리스트를 통과한 품목만 등록합니다.</p></article>
   </div>
 
   <form class="form-card" id="bulk-form" novalidate>
@@ -1000,7 +983,6 @@ def build_safety():
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbar" aria-label="위치"><a href="index.html">홈</a><span>›</span><b>안전 체크리스트</b></nav>
-    <p class="eyebrow">SAFETY · LEGAL CHECKLIST</p>
     <h1>상품 등록·판매 안전 체크리스트</h1>
     <p>2026-12-29 조회 기준 법령·고시를 정리했습니다. 법령은 바뀔 수 있으니 판매·구매 전 최신 원문을 확인해 주세요.</p>
   </div>
@@ -1019,8 +1001,8 @@ def build_safety():
   <div class="blk">
     <div class="blk-h"><span class="no">02</span><h2>우리가 취급하는 것 / 취급하지 않는 것</h2></div>
     <div class="coursegrid">
-      <article class="ccard"><span class="for">YES · 취급</span><h3>규정을 통과한 액세서리</h3><p>레이저태그 전용 장비·충전 배터리·커버·QR 세트·스마트 수류탄·택티컬 파우치·벨트·케이스·보호구·패치·표적지. 레이저 발광이 없는 PEQ 배터리케이스.</p></article>
-      <article class="ccard"><span class="for">NO · 취급 안 함</span><h3>모의총포·도검·전자충격기·분사기·개조</h3><p>실총과 비슷한 모형, 컬러파트 제거·도색, 성능 개조, 도검, 전자충격기, 최루 분사기, 3R·3B급 레이저. 등록 자체를 하지 않습니다.</p></article>
+      <article class="ccard"><span class="for">취급</span><h3>규정을 통과한 액세서리</h3><p>레이저태그 전용 장비·충전 배터리·커버·QR 세트·스마트 수류탄·택티컬 파우치·벨트·케이스·보호구·패치·표적지. 레이저 발광이 없는 PEQ 배터리케이스.</p></article>
+      <article class="ccard"><span class="for">취급 안 함</span><h3>모의총포·도검·전자충격기·분사기·개조</h3><p>실총과 비슷한 모형, 컬러파트 제거·도색, 성능 개조, 도검, 전자충격기, 최루 분사기, 3R·3B급 레이저. 등록 자체를 하지 않습니다.</p></article>
     </div>
   </div>
 
@@ -1065,7 +1047,6 @@ def build_arenas():
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbar" aria-label="위치"><a href="index.html">홈</a><span>›</span><b>경기장·번들·코스</b></nav>
-    <p class="eyebrow">ARENAS · BUNDLES · COURSES</p>
     <h1>직영 경기장 4곳, 그리고 번들·코스</h1>
     <p>직영 경기장을 직접 운영하는 팀이 액세서리를 고릅니다. 경기장에서 쓰는 장비를 번들로 묶고, 단체·생일·기업 워크숍 코스까지 안내합니다.</p>
   </div>
@@ -1089,9 +1070,9 @@ def build_arenas():
   </div>
 
   <div class="blk" id="gallery">
-    <div class="blk-h"><span class="no">04</span><h2>행사·경기 사진 (사진 자리)</h2></div>
+    <div class="blk-h"><span class="no">04</span><h2>행사·경기 사진</h2></div>
     {gallery_html(light=True)}
-    <p class="pd-caption" style="margin-top:10px">직영 경기장의 실제 행사·단체·게임 사진이 준비되면 이 자리에 교체합니다. 권장 규격: 1200×800 · WebP.</p>
+    <p class="pd-caption" style="margin-top:10px">직영 경기장의 행사·단체·게임 사진이 준비되는 대로 올립니다.</p>
   </div>
 
   <div class="blk">
@@ -1105,7 +1086,7 @@ def build_arenas():
   </div>
 
   <div class="band" style="margin:30px 0 26px">
-    <div><p class="eyebrow">NEXT STEP</p><h2>번들·코스 견적 문의</h2><p>품목·수량·사용 일정을 보내주시면 확인 후 회신드립니다.</p></div>
+    <div><p class="eyebrow">문의</p><h2>번들·코스 견적 문의</h2><p>품목·수량·사용 일정을 보내주시면 확인 후 회신드립니다.</p></div>
     <div class="band-actions"><a class="btn btn-volt" href="bulk.html">문의 폼 열기 →</a><a class="btn btn-ghost" href="tel:{TEL}">전화 {TEL}</a></div>
   </div>
 </div>
@@ -1128,7 +1109,6 @@ def build_guides_index():
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbar" aria-label="위치"><a href="../index.html">홈</a><span>›</span><b>가이드</b></nav>
-    <p class="eyebrow">GUIDE · 가이드</p>
     <h1>사기 전에 읽어 볼 것</h1>
     <p>레이저태그 액세서리의 용도·법규·현장 경험을 질문 형식으로 정리했습니다.</p>
   </div>
@@ -1164,19 +1144,19 @@ def build_guide(g):
   <h1>{e(g["title"])}</h1>
   <p class="dek">{e(g["dek"])}</p>
   {g["body"]}
-  <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+  <h2>자주 묻는 질문</h2>
   <div class="faq">{faq_html}</div>
   <div class="cta-box">
     <div><b>관련 상품 보기</b><span>가격 문의 · 직영 경기장에서 먼저 써 봅니다</span></div>
     {cta_btn}
   </div>
   <div class="related">
-    <div class="sec-head"><div><p class="eyebrow">RELATED · 관련 상품</p><h2>이 글의 품목</h2></div></div>
+    <div class="sec-head"><div><p class="eyebrow">관련 상품</p><h2>이 글의 품목</h2></div></div>
     <div class="pgrid">
 {rel_cards}
     </div>
   </div>
-  <h2><span class="n">MORE</span>다른 가이드</h2>
+  <h2>다른 가이드</h2>
   <div class="glist">
 {others_html}
   </div>

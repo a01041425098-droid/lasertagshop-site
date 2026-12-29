@@ -6,12 +6,12 @@ import os, html
 
 # 카테고리별 포인트 색
 ACCENT = {
-    "equipment": "#cdf34a",
-    "power": "#ffb648",
-    "extension": "#5ad2ff",
-    "tactical": "#a9c0d4",
-    "protection": "#7bf0b9",
-    "optics": "#ff8a5c",
+    "equipment": "#5c6b3f",
+    "power": "#b26a1f",
+    "extension": "#3d6f8e",
+    "tactical": "#6b665f",
+    "protection": "#3f7a5a",
+    "optics": "#a3512f",
 }
 
 # 아이콘: (0,0) 중심, 대략 ±110 x ±95 안쪽. stroke 는 상위 <g>에서 지정.
@@ -208,65 +208,40 @@ CORNER = 'M 22 46 L 22 22 L 46 22 M 434 22 L 458 22 L 458 46 M 458 314 L 458 338
 
 
 def frame(icon: str, accent: str, label: str, seed: int = 0) -> str:
-    """480x360 일러스트 한 장(문자열)."""
+    """480x360 일러스트 한 장(문자열) — 2026-12-29 사람 손질: 종이색 바탕 + 먹색 선, 스탬프·격자·글로우 없음."""
     inner = ICONS[icon]
-    # 장식 원 위치를 상품마다 살짝 다르게
-    dx = ((seed * 37) % 60) - 30
-    dy = ((seed * 53) % 40) - 20
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="{html.escape(label)} — 연출용 일러스트">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151d24"/><stop offset=".55" stop-color="#0d1318"/><stop offset="1" stop-color="#080b0e"/></linearGradient>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/></pattern>
-<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="{accent}" stop-opacity=".22"/><stop offset="1" stop-color="{accent}" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="480" height="360" fill="url(#bg)"/>
-<rect width="480" height="360" fill="url(#grid)"/>
-<circle cx="{240+dx}" cy="{172+dy}" r="150" fill="url(#glow)"/>
-<circle cx="240" cy="172" r="118" fill="none" stroke="{accent}" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="3 9"/>
-<path d="{CORNER}" fill="none" stroke="{accent}" stroke-width="3" stroke-linecap="square"/>
-<text x="34" y="44" fill="{accent}" fill-opacity=".8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">LTS · ART / {label[:2].upper() if label else "LT"}</text>
-<text x="446" y="44" text-anchor="end" fill="#ffffff" fill-opacity=".32" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5">PREVIEW 2026.12</text>
-<g transform="translate(240 172)" fill="none" stroke="{accent}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" color="{accent}">{inner}</g>
-<path d="M 240 318 L 252 318 M 246 312 L 246 324" stroke="{accent}" stroke-opacity=".5" stroke-width="2"/>
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="{accent}"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">{inner}</g>
 </svg>'''
 
 
 def hero_svg() -> str:
     return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" role="img" aria-label="레이저태그 조준 표적 연출 일러스트">
-<defs>
-<pattern id="hgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="1"/></pattern>
-<radialGradient id="hglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#cdf34a" stop-opacity=".28"/><stop offset="1" stop-color="#cdf34a" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="560" height="520" fill="url(#hgrid)"/>
-<circle cx="300" cy="250" r="230" fill="url(#hglow)"/>
-<g fill="none" stroke="#cdf34a" stroke-linecap="round">
-<circle cx="300" cy="250" r="196" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="4 10"/>
-<circle cx="300" cy="250" r="150" stroke-opacity=".5" stroke-width="2"/>
-<circle cx="300" cy="250" r="104" stroke-opacity=".75" stroke-width="2.5"/>
-<circle cx="300" cy="250" r="56" stroke-width="3"/>
-<path d="M 300 18 L 300 98 M 300 402 L 300 482 M 68 250 L 148 250 M 452 250 L 532 250" stroke-width="3"/>
-<path d="M 300 250 L 300 250" />
+<rect width="560" height="520" fill="#efece2"/>
+<g fill="none" stroke="#1c1c1c" stroke-linecap="round">
+<circle cx="280" cy="260" r="190" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="4 10"/>
+<circle cx="280" cy="260" r="140" stroke-opacity=".45" stroke-width="2"/>
+<circle cx="280" cy="260" r="96" stroke-opacity=".7" stroke-width="2.5"/>
+<circle cx="280" cy="260" r="52" stroke-width="3"/>
+<path d="M 280 40 L 280 112 M 280 408 L 280 480 M 60 260 L 132 260 M 428 260 L 500 260" stroke-width="3"/>
 </g>
-<circle cx="300" cy="250" r="12" fill="#cdf34a"/>
-<circle cx="300" cy="250" r="26" fill="none" stroke="#cdf34a" stroke-width="2" stroke-opacity=".6"/>
-<path d="M 40 470 L 300 250" stroke="#cdf34a" stroke-width="2.5" stroke-opacity=".55" stroke-dasharray="2 12" fill="none"/>
-<path d="M 520 60 L 300 250" stroke="#ff5a1f" stroke-width="2.5" stroke-opacity=".7" stroke-dasharray="14 8" fill="none"/>
-<circle cx="520" cy="60" r="9" fill="#ff5a1f"/>
-<circle cx="40" cy="470" r="7" fill="none" stroke="#cdf34a" stroke-width="2.5"/>
-<g fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="1.5">
-<path d="M 20 40 L 20 20 L 40 20 M 520 20 L 540 20 L 540 40 M 540 480 L 540 500 L 520 500 M 40 500 L 20 500 L 20 480"/>
-</g>
-<text x="530" y="40" text-anchor="end" fill="#cdf34a" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">TAG · 01</text>
+<circle cx="280" cy="260" r="10" fill="#c2410c"/>
+<path d="M 40 470 L 280 260" stroke="#1c1c1c" stroke-width="2" stroke-opacity=".35" stroke-dasharray="2 12" fill="none"/>
+<path d="M 520 60 L 280 260" stroke="#c2410c" stroke-width="2.5" stroke-opacity=".8" stroke-dasharray="12 8" fill="none"/>
+<circle cx="520" cy="60" r="8" fill="#c2410c"/>
+<circle cx="40" cy="470" r="6" fill="none" stroke="#1c1c1c" stroke-width="2" stroke-opacity=".6"/>
 </svg>'''
 
 
 def favicon_svg() -> str:
     return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#101418"/>
-<circle cx="32" cy="32" r="17" fill="none" stroke="#cdf34a" stroke-width="3"/>
-<circle cx="32" cy="32" r="7" fill="none" stroke="#cdf34a" stroke-width="3"/>
-<circle cx="32" cy="32" r="2.6" fill="#cdf34a"/>
-<path d="M 32 6 L 32 16 M 32 48 L 32 58 M 6 32 L 16 32 M 48 32 L 58 32" stroke="#cdf34a" stroke-width="3" stroke-linecap="round"/>
+<rect width="64" height="64" rx="12" fill="#1a1a1a"/>
+<circle cx="32" cy="32" r="17" fill="none" stroke="#f4efe6" stroke-width="3"/>
+<circle cx="32" cy="32" r="7" fill="none" stroke="#f4efe6" stroke-width="3"/>
+<circle cx="32" cy="32" r="2.6" fill="#e8590c"/>
+<path d="M 32 6 L 32 16 M 32 48 L 32 58 M 6 32 L 16 32 M 48 32 L 58 32" stroke="#f4efe6" stroke-width="3" stroke-linecap="round"/>
 </svg>'''
 
 
