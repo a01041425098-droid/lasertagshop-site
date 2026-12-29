@@ -464,6 +464,8 @@ def write_all(site_root: str, products: list, categories: list) -> None:
     os.makedirs(os.path.join(img, "cat"), exist_ok=True)
     cat_acc = {c["slug"]: ACCENT[c["slug"]] for c in categories}
     for i, p in enumerate(products):
+        if p.get("art") not in ICONS:
+            continue  # 흰 배경 실사풍 대표 사진(webp)만 있는 품목은 SVG 대체본을 만들지 않는다
         accent = cat_acc[p["cat"]]
         svg = frame(p["art"], accent, p["name"], seed=i + 1)
         with open(os.path.join(img, "p", p["slug"] + ".svg"), "w", encoding="utf-8") as f:
