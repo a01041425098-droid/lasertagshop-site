@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="현장용 멀티탭 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#b26a1f"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<rect x="-104" y="-36" width="208" height="72" rx="14"/>
+<circle cx="-58" cy="0" r="15"/>
+<circle cx="0" cy="0" r="15"/>
+<circle cx="58" cy="0" r="15"/>
+<path d="M -58 -8 L -58 8 M 0 -8 L 0 8 M 58 -8 L 58 8"/>
+<path d="M -104 8 C -126 12 -128 58 -96 68"/>
+</g>
+</svg>

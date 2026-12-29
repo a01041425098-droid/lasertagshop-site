@@ -11,7 +11,7 @@
 - `index.html` — 홈 (히어로·카테고리·직영 경기장·번들·BEST·NEW·브랜드·공동구매·안전·사진 슬롯·리뷰·가이드·FAQ)
 - `shop/index.html` — 전체 상품 (카테고리 필터·검색)
 - `c/<cat>.html` — 카테고리 6종 (equipment·power·extension·tactical·protection·optics)
-- `p/<slug>.html` — 상품 29종 상세 (가격 문의·확인 항목·안전 안내·관련 상품)
+- `p/<slug>.html` — 상품 59종 상세 (가격 문의·확인 항목·안전 안내·관련 상품)
 - `arenas.html` — 직영 경기장 4곳·번들·코스·사진 슬롯·현장 테스트 기준
 - `brands.html`, `bulk.html`(공동구매·도매·입점 문의 폼), `safety.html`(법규 안전 체크리스트)
 - `guides/index.html`, `guides/<slug>.html` — 가이드 5편

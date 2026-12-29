@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="메쉬 로어 페이스 마스크 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#3f7a5a"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<path d="M -78 -34 Q 0 -66 78 -34 L 66 14 Q 0 86 -66 14 Z"/>
+<path d="M -44 -22 Q 0 -42 44 -22"/>
+<path d="M -58 2 L 58 2" stroke-dasharray="4 10"/>
+<path d="M -52 26 L 52 26" stroke-dasharray="4 10"/>
+<path d="M -30 50 L 30 50" stroke-dasharray="4 10"/>
+<path d="M -78 -34 L -104 -46 M 78 -34 L 104 -46"/>
+</g>
+</svg>

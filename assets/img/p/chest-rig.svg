@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="게임용 체스트리그 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#6b665f"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<rect x="-84" y="-40" width="168" height="118" rx="12"/>
+<path d="M -84 -40 Q -74 -102 -34 -98 L -26 -64"/>
+<path d="M 84 -40 Q 74 -102 34 -98 L 26 -64"/>
+<path d="M -84 -2 L 84 -2"/>
+<rect x="-68" y="10" width="42" height="52" rx="6"/>
+<rect x="-13" y="10" width="42" height="52" rx="6"/>
+<rect x="42" y="10" width="26" height="52" rx="6"/>
+<path d="M -84 40 L -104 40 M 84 40 L 104 40"/>
+</g>
+</svg>

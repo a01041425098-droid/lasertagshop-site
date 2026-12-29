@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="벨트 서스펜더 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#6b665f"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<path d="M -56 -92 L -56 44 M 56 -92 L 56 44"/>
+<path d="M -56 -92 Q 0 -76 56 -92"/>
+<path d="M -56 -34 L 56 -34"/>
+<rect x="-100" y="40" width="200" height="30" rx="10"/>
+<rect x="-14" y="30" width="28" height="50" rx="5"/>
+</g>
+</svg>

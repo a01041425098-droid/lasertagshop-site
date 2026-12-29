@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="어드민 파우치 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#6b665f"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<rect x="-100" y="-54" width="200" height="112" rx="14"/>
+<path d="M -100 -24 L 100 -24"/>
+<path d="M -64 -44 L 64 -44" stroke-dasharray="8 10"/>
+<rect x="-76" y="4" width="62" height="32" rx="5"/>
+<path d="M 12 14 L 76 14 M 12 36 L 62 36"/>
+</g>
+</svg>

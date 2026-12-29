@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="배터리 보관 파우치 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#b26a1f"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<rect x="-72" y="-66" width="144" height="150" rx="18"/>
+<path d="M -72 -32 L 72 -32"/>
+<rect x="-18" y="-50" width="36" height="14" rx="4"/>
+<path d="M 6 -8 L -12 24 L 2 24 L -8 52 L 18 14 L 4 14 Z"/>
+<path d="M -72 58 L 72 58" stroke-dasharray="6 10"/>
+</g>
+</svg>

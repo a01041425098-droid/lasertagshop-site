@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="대용량 보조배터리 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#b26a1f"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<rect x="-62" y="-92" width="124" height="184" rx="22"/>
+<path d="M 8 -34 L -14 8 L 6 8 L -6 44 L 22 -2 L 2 -2 Z"/>
+<circle cx="-30" cy="66" r="5"/>
+<circle cx="-10" cy="66" r="5"/>
+<circle cx="10" cy="66" r="5"/>
+<circle cx="30" cy="66" r="5"/>
+<rect x="-16" y="76" width="32" height="14" rx="5"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="팀 구분 비브 — 연출용 일러스트">
+<rect width="480" height="360" fill="#f3f1ec"/>
+<rect x="28" y="28" width="34" height="4" fill="#3f7a5a"/>
+<g transform="translate(240 180)" fill="none" stroke="#1f1f1f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" color="#1f1f1f">
+<path d="M -74 -72 L -36 -88 L -24 -56 Q 0 -42 24 -56 L 36 -88 L 74 -72 L 88 -30 L 88 82 L -88 82 L -88 -30 Z"/>
+<path d="M -88 24 L 88 24 M -88 50 L 88 50" stroke-dasharray="8 12"/>
+</g>
+</svg>
