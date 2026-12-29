@@ -26,6 +26,21 @@ CAT = {c["slug"]: c for c in CATS}
 BRANDS = DATA["brands"]
 PRODUCTS = DATA["products"]
 BY = {p["slug"]: p for p in PRODUCTS}
+
+
+def pimg(p):
+    """실사풍 대표 사진(webp)이 있으면 webp, 아직 없으면 예전 SVG 일러스트로 대체."""
+    slug = p["slug"]
+    if os.path.exists(os.path.join(ROOT, "assets", "img", "p", slug + ".webp")):
+        return slug + ".webp", 'width="800" height="600"', "대표 이미지(참고용)"
+    return slug + ".svg", 'width="480" height="360"', "연출용 일러스트"
+
+
+def cimg(c):
+    slug = c["slug"]
+    if os.path.exists(os.path.join(ROOT, "assets", "img", "cat", slug + ".webp")):
+        return slug + ".webp", 'width="800" height="600"', "카테고리 대표 이미지(참고용)"
+    return slug + ".svg", 'width="480" height="360"', "카테고리 연출용 일러스트"
 GUIDE = {g["slug"]: g for g in GUIDES}
 CAT_GUIDE = {
     "equipment": "daejeon-laser-tag-guide",
@@ -360,9 +375,10 @@ def save(path, content):
 def pcard(p, depth):
     ref = ("원천사 참고가 US$" + p["usd"] + " · 판매가 아님") if p["usd"] else "공급가 확인 중"
     hay = " ".join([p["name"], p["sub"], p["brand"], CAT[p["cat"]]["name"], " ".join(p.get("keywords", []))])
+    pf, pdim, palt = pimg(p)
     return f'''<article class="pc" data-cat="{p["cat"]}" data-q="{e(hay)}">
   <a class="pc-art" href="{u(depth, "p/" + p["slug"] + ".html")}" aria-label="{e(p["name"])} 상세">
-    <img src="{u(depth, "assets/img/p/" + p["slug"] + ".webp")}" alt="{e(p["name"])} 대표 이미지(참고용)" width="800" height="600" loading="lazy">
+    <img src="{u(depth, "assets/img/p/" + pf)}" alt="{e(p["name"])} {palt}" {pdim} loading="lazy">
   </a>
   <div class="pc-body">
     <span class="pc-cat">{e(CAT[p["cat"]]["name"])}</span>
@@ -378,8 +394,9 @@ def pcard(p, depth):
 
 def cat_card(c, depth):
     n = sum(1 for p in PRODUCTS if p["cat"] == c["slug"])
+    cf, cdim, calt = cimg(c)
     return f'''<a class="catcard" href="{u(depth, "c/" + c["slug"] + ".html")}">
-  <span class="catcard-art"><img src="{u(depth, "assets/img/cat/" + c["slug"] + ".webp")}" alt="{e(c["name"])} 카테고리 대표 이미지(참고용)" width="800" height="600" loading="lazy"></span>
+  <span class="catcard-art"><img src="{u(depth, "assets/img/cat/" + cf)}" alt="{e(c["name"])} {calt}" {cdim} loading="lazy"></span>
   <span class="catcard-body"><strong>{e(c["name"])}</strong><span>{e(c["desc"])}</span><em>품목 {n}종 보기 →</em></span>
 </a>'''
 
@@ -765,6 +782,7 @@ def build_product(p):
         rel += [x for x in PRODUCTS if x["cat"] != p["cat"] and x["slug"] != p["slug"]][: 4 - len(rel)]
     rel_cards = "\n".join(pcard(x, depth) for x in rel)
     guide = GUIDE[CAT_GUIDE[p["cat"]]]
+    pf, pdim, palt = pimg(p)
     copy_text = "\n".join([
         "[레이저태그샵 가격 문의]", "상품: " + p["name"], "카테고리: " + c["name"],
         "수량: ", "연락처: ", "요청사항: ", "", "상품 페이지: " + BASE + "p/" + p["slug"] + ".html",
@@ -778,9 +796,9 @@ def build_product(p):
     <div class="pd-top">
       <div>
         <div class="pd-art">
-          <!-- 대표 이미지(참고용): assets/img/p/{p["slug"]}.webp (960×720, WebP) -->
-          <img src="../assets/img/p/{p["slug"]}.webp" alt="{e(p["name"])} 대표 이미지(참고용)" width="800" height="600">
-          <span class="img-note">{DESC_NOTE}</span>
+          <!-- 대표 이미지(참고용): assets/img/p/{pf} (1순위 960×720 WebP, 없으면 SVG 일러스트) -->
+          <img src="../assets/img/p/{pf}" alt="{e(p["name"])} {palt}" {pdim}>
+          <span class="img-note">{palt}</span>
         </div>
         <p class="pd-caption">{PHOTO_NOTE}</p>
       </div>
@@ -841,7 +859,7 @@ def build_product(p):
         "@type": "Product",
         "@id": BASE + "p/" + p["slug"] + ".html#product",
         "name": p["name"], "description": p["blurb"], "category": c["name"],
-        "image": BASE + "assets/img/p/" + p["slug"] + ".webp",
+        "image": BASE + "assets/img/p/" + pf,
         "brand": {"@type": "Brand", "name": p["brand"]} if p["brand"] and p["brand"] != "브랜드 확인 중" else None,
         "offers": {"@type": "Offer", "url": BASE + "p/" + p["slug"] + ".html",
                    "availability": "https://schema.org/PreOrder", "priceCurrency": "KRW", "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "KRW", "valueAddedTaxIncluded": True}},
