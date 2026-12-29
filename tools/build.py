@@ -274,7 +274,7 @@ def drawer(depth):
     return f'''<aside class="drawer" id="drawer" aria-hidden="true">
   <div class="drawer-bg" data-drawer-close></div>
   <div class="drawer-panel" role="dialog" aria-label="메뉴">
-    <div class="drawer-head"><strong>{SITE_NAME} 메뉴</strong><button class="drawer-close" type="button" data-drawer-close aria-label="메뉴 닫기">✕</button></div>
+    <div class="drawer-head"><strong>{SITE_NAME} 메뉴</strong><button class="drawer-close" type="button" data-drawer-close aria-label="메뉴 닫기">×</button></div>
     <form action="{u(depth, "shop/index.html")}" method="get" role="search">
       <input type="search" name="q" placeholder="배터리·수류탄·파우치 검색" aria-label="상품 검색">
       <button type="submit">검색</button>
