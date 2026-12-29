@@ -17,7 +17,8 @@ COMPANY = "주식회사 세보에너지"
 ADDR = "대전광역시 대덕구 벚꽃길 116-1"
 TEL = "1522-1506"
 EMAIL = "a01041425098@gmail.com"
-DESC_NOTE = "이미지는 연출용·실제 상품과 다를 수 있음"
+DESC_NOTE = "대표 이미지(참고용)"
+PHOTO_NOTE = "※ 대표 이미지(참고용) — 실제 납품 사양은 견적 시 실물로 확인합니다."
 
 DATA = json.load(open(os.path.join(ROOT, "data", "products.json"), encoding="utf-8"))
 CATS = DATA["categories"]
@@ -321,7 +322,7 @@ def footer(depth):
       </div>
     </div>
     <p class="foot-biz"><b>사업자 정보</b> — {COMPANY} · 대표 김대현 · 사업자등록번호 314-81-99639 · 통신판매업 신고번호 [확인 후 기입] · {ADDR} · {TEL} · {EMAIL}</p>
-    <p class="foot-note">미리보기 중입니다 — 상품·가격이 확정되기 전에는 검색 노출과 외부 홍보를 하지 않습니다. 모든 상품 이미지는 연출용 일러스트로 실제 상품과 다를 수 있습니다.</p>
+    <p class="foot-note">미리보기 중입니다 — 상품·가격이 확정되기 전에는 검색 노출과 외부 홍보를 하지 않습니다. 모든 상품 이미지는 대표 이미지(참고용)이며, 실제 납품 사양은 견적 시 실물로 확인합니다.</p>
     <div class="foot-bottom"><span>© 2026 {COMPANY} · {SITE_NAME}</span><span>가격 문의 · 공동구매 · 도매 · 입점</span></div>
   </div>
 </footer>
@@ -361,7 +362,7 @@ def pcard(p, depth):
     hay = " ".join([p["name"], p["sub"], p["brand"], CAT[p["cat"]]["name"], " ".join(p.get("keywords", []))])
     return f'''<article class="pc" data-cat="{p["cat"]}" data-q="{e(hay)}">
   <a class="pc-art" href="{u(depth, "p/" + p["slug"] + ".html")}" aria-label="{e(p["name"])} 상세">
-    <img src="{u(depth, "assets/img/p/" + p["slug"] + ".svg")}" alt="{e(p["name"])} 연출용 일러스트" width="480" height="360" loading="lazy">
+    <img src="{u(depth, "assets/img/p/" + p["slug"] + ".webp")}" alt="{e(p["name"])} 대표 이미지(참고용)" width="800" height="600" loading="lazy">
   </a>
   <div class="pc-body">
     <span class="pc-cat">{e(CAT[p["cat"]]["name"])}</span>
@@ -378,7 +379,7 @@ def pcard(p, depth):
 def cat_card(c, depth):
     n = sum(1 for p in PRODUCTS if p["cat"] == c["slug"])
     return f'''<a class="catcard" href="{u(depth, "c/" + c["slug"] + ".html")}">
-  <span class="catcard-art"><img src="{u(depth, "assets/img/cat/" + c["slug"] + ".svg")}" alt="{e(c["name"])} 연출용 일러스트" width="480" height="360" loading="lazy"></span>
+  <span class="catcard-art"><img src="{u(depth, "assets/img/cat/" + c["slug"] + ".webp")}" alt="{e(c["name"])} 카테고리 대표 이미지(참고용)" width="800" height="600" loading="lazy"></span>
   <span class="catcard-body"><strong>{e(c["name"])}</strong><span>{e(c["desc"])}</span><em>품목 {n}종 보기 →</em></span>
 </a>'''
 
@@ -503,7 +504,7 @@ def build_home():
     <div class="catgrid">
 {cat_cards}
     </div>
-    <p class="pd-caption" style="margin-top:12px">상품 이미지는 연출용 일러스트입니다. 실제 상품과 다를 수 있습니다.</p>
+    <p class="pd-caption" style="margin-top:12px">{PHOTO_NOTE}</p>
   </div>
 </section>
 
@@ -692,7 +693,7 @@ def build_shop():
       <input type="search" id="shop-q" name="q" placeholder="품목명·키워드로 검색 — 예: 배터리, 수류탄, 파우치" aria-label="상품 검색">
       <button type="submit">검색</button>
     </form>
-    <div class="tool-info"><span><strong>총 <span id="result-count">{len(PRODUCTS)}</span>개</strong> 품목</span><span>모든 이미지는 연출용 일러스트입니다 · 가격 문의 품목은 확인 후 회신</span></div>
+    <div class="tool-info"><span><strong>총 <span id="result-count">{len(PRODUCTS)}</span>개</strong> 품목</span><span>모든 상품 이미지는 대표 이미지(참고용)입니다 · 가격 문의 품목은 확인 후 회신</span></div>
   </div>
   <div class="noresult" id="noresult"><b>검색 결과가 없습니다</b><p>다른 키워드로 찾아보시거나, 품목·수량을 <a href="../bulk.html" style="text-decoration:underline">문의</a>로 보내주세요.</p></div>
   <div class="pgrid" id="pgrid">
@@ -777,11 +778,11 @@ def build_product(p):
     <div class="pd-top">
       <div>
         <div class="pd-art">
-          <!-- PHOTO SLOT product: assets/img/p/{p["slug"]}.webp (800×800, WebP) — 실제 상품 사진 도착 시 교체 -->
-          <img src="../assets/img/p/{p["slug"]}.svg" alt="{e(p["name"])} 연출용 일러스트" width="480" height="360">
+          <!-- 대표 이미지(참고용): assets/img/p/{p["slug"]}.webp (960×720, WebP) -->
+          <img src="../assets/img/p/{p["slug"]}.webp" alt="{e(p["name"])} 대표 이미지(참고용)" width="800" height="600">
           <span class="img-note">{DESC_NOTE}</span>
         </div>
-        <p class="pd-caption">이미지는 연출용 일러스트로 실제 상품과 다를 수 있습니다. 실제 상품 사진은 준비되는 대로 교체합니다.</p>
+        <p class="pd-caption">{PHOTO_NOTE}</p>
       </div>
       <div class="pd-info">
         <div class="pd-chips"><a class="chip" href="../c/{c["slug"]}.html">{e(c["name"])}</a>{brand_line}</div>
@@ -840,7 +841,7 @@ def build_product(p):
         "@type": "Product",
         "@id": BASE + "p/" + p["slug"] + ".html#product",
         "name": p["name"], "description": p["blurb"], "category": c["name"],
-        "image": BASE + "assets/img/p/" + p["slug"] + ".svg",
+        "image": BASE + "assets/img/p/" + p["slug"] + ".webp",
         "brand": {"@type": "Brand", "name": p["brand"]} if p["brand"] and p["brand"] != "브랜드 확인 중" else None,
         "offers": {"@type": "Offer", "url": BASE + "p/" + p["slug"] + ".html",
                    "availability": "https://schema.org/PreOrder", "priceCurrency": "KRW", "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "KRW", "valueAddedTaxIncluded": True}},
@@ -1213,7 +1214,7 @@ def build_llms():
     lines = []
     lines.append(f"# {SITE_NAME} — 레이저태그 액세서리 스토어 (비공개 미리보기)")
     lines.append("")
-    lines.append("> 직영 경기장 4곳(대전 오월드·은행, 부산 광안·서면)을 직접 운영하는 주식회사 세보에너지가 만든 레이저태그 전용 액세서리 스토어. 2026-12-29 현재 비공개 미리보기이며, 상품·가격이 확정되기 전에는 검색 노출하지 않습니다. 모든 상품 이미지는 연출용 일러스트입니다.")
+    lines.append("> 직영 경기장 4곳(대전 오월드·은행, 부산 광안·서면)을 직접 운영하는 주식회사 세보에너지가 만든 레이저태그 전용 액세서리 스토어. 2026-12-29 현재 비공개 미리보기이며, 상품·가격이 확정되기 전에는 검색 노출하지 않습니다. 모든 상품 이미지는 대표 이미지(참고용)이며 실제 납품 사양은 견적 시 실물로 확인합니다.")
     lines.append("")
     lines.append("## 기본 정보")
     lines.append(f"- 사이트: {BASE}")

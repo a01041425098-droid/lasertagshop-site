@@ -602,7 +602,8 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.015em}
 /* 카드: 둥글게·들썩임·그림자 빼기 */
 .catcard,.pc,.gcard,.faq,.tools,.spec-wrap,.tbl-wrap,.form-card,.empty-review,.brandchip,.grow,.bcard,.rule,.acard,.bcard2,.ccard,.scard{border-radius:8px}
 .catcard:hover,.pc:hover,.gcard:hover{transform:none;box-shadow:none;border-color:#b9b6aa}
-.catcard-art,.pc-art,.pd-art{background:#f3f1ec}
+.catcard-art,.pc-art,.pd-art{background:#fff}
+.pd-art{border:1px solid var(--line)}
 .pc:hover .pc-art img{transform:none}
 .catcard-body strong{font-weight:700}
 .catcard-body em{color:#1a1a1a;font-weight:600}

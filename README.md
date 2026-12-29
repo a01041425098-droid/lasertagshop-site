@@ -27,8 +27,11 @@ python3 tools/build.py
 `tools/build.py`가 `data/products.json`과 `tools/guides_content.py`를 읽어 모든 HTML·`sitemap.xml`·`llms.txt`·SVG 일러스트를 다시 씁니다.
 
 ## 이미지 원칙
-- 모든 상품·카테고리 그림은 `tools/art.py`의 도형으로만 그린 자체 제작 SVG 일러스트입니다. 타사 사진·로고 파일은 쓰지 않습니다.
-- 각 그림에 "이미지는 연출용·실제 상품과 다를 수 있음" 표기를 넣습니다.
+- 상품 59종·카테고리 6종 대표 이미지는 2026-12-30 자체 생성한 **흰 배경 실사풍 스튜디오 제품 사진**입니다(`assets/img/p/<slug>.webp`, `assets/img/cat/<slug>.webp`, 960×720 WebP). 타사 사진·로고 파일은 쓰지 않습니다.
+- 로고·상표·문구가 들어가지 않도록 만들었고, 실제 총포·모의총포로 보이는 물건은 없습니다(레이저태그 스포츠 장비·보호구·케이스·소모품만).
+- 각 상품 상세 이미지 아래에 `※ 대표 이미지(참고용) — 실제 납품 사양은 견적 시 실물로 확인합니다.` 표기를 둡니다. 실제 납품 사진이 생기면 같은 경로의 WebP를 바꿔 끼우면 됩니다.
+- `tools/art.py`의 SVG 도면은 예전 연출용 일러스트의 보관용 원본으로만 남겨 두고, HTML에서는 쓰지 않습니다.
+- 실제 경기장·행사 사진 7장(`assets/img/photos/`)은 대표님이 주신 실사 컷으로 그대로 유지합니다.
 
 ## 실제 사진 슬롯 (행사·경기 사진 도착 시 교체)
 | 자리 | 파일 경로 | 권장 규격 |
@@ -40,6 +43,6 @@ python3 tools/build.py
 | 갤러리 04 생일파티 | `assets/img/photos/gallery-04-birthday.webp` | 1200×800 · WebP |
 | 갤러리 05 지자체 축제 체험존 | `assets/img/photos/gallery-05-festival.webp` | 1200×800 · WebP |
 | 갤러리 06 학교 출장 수업 | `assets/img/photos/gallery-06-outreach.webp` | 1200×800 · WebP |
-| 상품 사진 | `assets/img/p/<slug>.webp` | 800×800 · WebP |
+| 상품 사진 | `assets/img/p/<slug>.webp` | 960×720(4:3) · WebP |
 
 교체 위치는 HTML 안의 `<!-- PHOTO SLOT ... -->` 주석을 찾으면 됩니다.
