@@ -1,0 +1,6 @@
+# 레이저태그샵 — 비공개 미리보기 (상품·가격 확정 전 검색 노출 차단)
+# 공개 전환 시: 아래 Disallow 라인을 지우고, 모든 HTML의 <meta name="robots" content="noindex, nofollow">를 제거한 뒤 sitemap.xml을 검색엔진에 제출합니다.
+User-agent: *
+Disallow: /
+
+Sitemap: https://a01041425098-droid.github.io/lasertagshop-site/sitemap.xml

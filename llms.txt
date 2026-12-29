@@ -1,0 +1,98 @@
+# 레이저태그샵 — 레이저태그 액세서리 스토어 (비공개 미리보기)
+
+> 직영 경기장 4곳(대전 오월드·은행, 부산 광안·서면)을 직접 운영하는 주식회사 세보에너지가 만든 레이저태그 전용 액세서리 스토어. 2026-12-29 현재 비공개 미리보기이며, 상품·가격이 확정되기 전에는 검색 노출하지 않습니다. 모든 상품 이미지는 연출용 일러스트입니다.
+
+## 기본 정보
+- 사이트: https://a01041425098-droid.github.io/lasertagshop-site/
+- 운영: 주식회사 세보에너지
+- 주소: 대전광역시 대덕구 벚꽃길 116-1
+- 전화: 1522-1506
+- 이메일: a01041425098@gmail.com
+- 상태: 비공개 미리보기 (noindex, robots Disallow: /)
+- 가격 원칙: 원가·관세·부가세·배송비 확인 전에는 판매가를 표시하지 않음(‘가격 문의’). 원천사 공개 참고가만 USD로 병기.
+
+## 카테고리
+- 레이저태그 장비 (4종): https://a01041425098-droid.github.io/lasertagshop-site/c/equipment.html — 총·조끼·헤드밴드·마커
+- 배터리·소모품 (4종): https://a01041425098-droid.github.io/lasertagshop-site/c/power.html — 충전 배터리·그립/배럴팁 커버·QR 세트
+- 게임 확장 (3종): https://a01041425098-droid.github.io/lasertagshop-site/c/extension.html — 스마트 수류탄·반사경 레드닷·폰 브래킷
+- 택티컬 기어 (9종): https://a01041425098-droid.github.io/lasertagshop-site/c/tactical.html — 파우치·벨트·홀스터·건슬링·백팩
+- 보호구·패치 (5종): https://a01041425098-droid.github.io/lasertagshop-site/c/protection.html — 고글·마스크·장갑·패치·구급 파우치
+- 표적기·케이스 (4종): https://a01041425098-droid.github.io/lasertagshop-site/c/optics.html — PEQ 배터리케이스·레일 커버·슬링·표적지
+
+## 상품 목록 (가격 미정 · 가격 문의)
+- BRX 태그 소총 [레이저태그 장비] — 가격 문의 / 원천사 공개 참고가 US$399.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/brx-tag-rifle.html
+- 전술 조끼 (센서 베스트) [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/tactical-vest.html
+- 헤드밴드 센서 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/headband-sensor.html
+- 거점 마커 (비콘) [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/base-marker.html
+- BRX 충전 배터리 [배터리·소모품] — 가격 문의 · KC 확인 중 / 원천사 공개 참고가 US$39.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/brx-battery.html
+- 그립 커버 [배터리·소모품] — 가격 문의 / 원천사 공개 참고가 US$11.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/grip-cover.html
+- 배럴팁 커버 [배터리·소모품] — 가격 문의 / 원천사 공개 참고가 US$11.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/barrel-tip-cover.html
+- QR 코드·리스폰 세트 [배터리·소모품] — 가격 문의 / 원천사 공개 참고가 US$39.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/qr-respawn-set.html
+- 스마트 수류탄 [게임 확장] — 가격 문의 / 원천사 공개 참고가 US$179.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/smart-grenade.html
+- 반사경 레드닷 사이트 [게임 확장] — 법규 확인 후 등록 / 원천사 공개 참고가 US$64.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/reflex-red-dot.html
+- 폰 브래킷 [게임 확장] — 가격 문의 / 원천사 공개 참고가 US$34.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/phone-bracket.html
+- 택티컬 휴대폰 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/phone-pouch.html
+- 덤프 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/dump-pouch.html
+- 폼패드 물병 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/bottle-pouch.html
+- 유틸리티 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/utility-pouch.html
+- 워벨트 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/war-belt.html
+- 코브라 벨트 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/cobra-belt.html
+- 홀스터 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/holster.html
+- 레그 홀스터 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/leg-holster.html
+- 건슬링 (퀵릴리즈형) [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/weapon-sling.html
+- 보호 고글 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/safety-goggles.html
+- 페이스 마스크 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/face-mask.html
+- 전술 장갑 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/tactical-gloves.html
+- 커스텀 패치·명찰 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/custom-patch.html
+- 구급 파우치 세트 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/med-pouch.html
+- PEQ 배터리케이스 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/peq-battery-case.html
+- 레일 커버 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/rail-cover.html
+- 슬링 스트랩 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/sling-strap.html
+- 종이 표적지 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/paper-target.html
+
+## 가이드
+- 레이저태그 스마트 수류탄 가격, 얼마면 살 수 있을까 — 게임 확장 장비 3가지 — https://a01041425098-droid.github.io/lasertagshop-site/guides/laser-tag-smart-grenade-price.html
+- 레이저태그 전용 전술 조끼, 파우치·벨트는 어떻게 고를까 — https://a01041425098-droid.github.io/lasertagshop-site/guides/laser-tag-vest-pouch.html
+- 레이저태그 총기 컬러파트 규정 — 완구와 모의총포는 어디서 갈리나 — https://a01041425098-droid.github.io/lasertagshop-site/guides/laser-tag-colorpart-rule.html
+- 레이저태그 배터리·QR 세트 — 경기장에서 무엇이 먼저 떨어질까 — https://a01041425098-droid.github.io/lasertagshop-site/guides/laser-tag-battery-consumables.html
+- 대전 레이저태그 어디서 할까? — 직영 4개 매장과 단체·생일 코스 안내 — https://a01041425098-droid.github.io/lasertagshop-site/guides/daejeon-laser-tag-guide.html
+
+## 안전·법규 요약 (2026-12-29 조회)
+- 총포 모양·발사체가 없는 파우치·벨트·케이스·배터리·패치·커버는 총포·도검·화약류에 해당하지 않음. 조끼는 게임용·코스튬 표기(방탄·방검 표기 금지).
+- 에어소프트건은 컬러파트(주황·빨강·파랑 등 고시인성)가 있는 완구형만: 발사체 지름 5.7mm 이상 · 무게 0.2g 이하 · 운동에너지 0.02kgf·m 이하 · 앞부분 둥금 · 90dB 이하 · 가연성 불꽃 없음.
+- 레이저포인터·조준기는 전기생활용품안전법상 휴대용 레이저용품 KC 안전확인 1급·2급(약 1mW 이하)만.
+- 모의총포·도검·전자충격기·분사기·개조는 취급하지 않음.
+- 전체: https://a01041425098-droid.github.io/lasertagshop-site/safety.html
+
+## 직영 경기장 4곳
+- 대전 오월드점 (야외 · 최대 60명): 대전 중구 사정공원로 70, 오월드 내 플라워랜드
+- 대전 은행점 (실내 · 최대 24명): 대전 중구 대종로480번길 7, 3층
+- 부산 광안점 (실내 · 최대 24명): 부산 수영구 광안해변로 269, 지하 1층
+- 부산 서면점 (실내 · 최대 36명): 부산 부산진구 중앙대로692번길 39, 2층
+
+## 자주 묻는 질문
+- Q: 가격이 왜 ‘가격 문의’로 되어 있나요?
+  A: 원천사 공급 단가와 국내 관세·부가세·배송비를 확인한 뒤에만 판매가를 표시합니다. 확인 전 숫자는 적지 않습니다. 상품 페이지의 ‘이메일로 가격 문의’나 1522-1506으로 품목·수량을 보내주시면 확인 후 회신드립니다.
+- Q: 지금 주문할 수 있나요?
+  A: 이 화면은 비공개 미리보기입니다. 상품과 가격이 확정되면 주문 기능을 엽니다.
+- Q: 레이저태그 액세서리는 합법인가요?
+  A: 총포 모양·발사체가 없는 배터리·파우치·케이스·패치 등은 총포·도검·화약류에 해당하지 않습니다. 에어소프트건은 컬러파트가 있는 완구형만, 레이저 조준기는 1·2급 KC 안전확인 제품만 취급합니다. 모의총포·도검·전자충격기·분사기는 취급하지 않습니다.
+- Q: 레이저태그샵과 레이저태그스포츠는 어떤 관계인가요?
+  A: 둘 다 주식회사 세보에너지가 운영합니다. 레이저태그스포츠(lasertag.kr)는 직영 경기장 4곳과 출장·장비 상담을, 레이저태그샵은 레이저태그 전용 장비·액세서리 판매를 맡습니다.
+- Q: 단체·경기장 공동구매가 되나요?
+  A: 네. 10개 단위 공동구매와 파트너 경기장 도매, 브랜드사 입점 문의를 받습니다. 공동구매·도매·입점 문의 페이지에서 내용을 보내주세요.
+- Q: 배송·교환 규정은 어떻게 되나요?
+  A: 오픈 전 확정 예정입니다. 확정되는 대로 이 사이트에 공지합니다.
+
+## 주요 페이지
+- 홈: https://a01041425098-droid.github.io/lasertagshop-site/
+- 전체상품: https://a01041425098-droid.github.io/lasertagshop-site/shop/index.html
+- 경기장·번들·코스: https://a01041425098-droid.github.io/lasertagshop-site/arenas.html
+- 브랜드관: https://a01041425098-droid.github.io/lasertagshop-site/brands.html
+- 안전 체크리스트: https://a01041425098-droid.github.io/lasertagshop-site/safety.html
+- 공동구매·도매·입점 문의: https://a01041425098-droid.github.io/lasertagshop-site/bulk.html
+- 가이드: https://a01041425098-droid.github.io/lasertagshop-site/guides/index.html
+
+## 주의
+- 이 사이트는 비공개 미리보기입니다. 외부 홍보·인용·색인하지 마세요.
+- 가격은 ‘가격 문의’ 상태이며, 임의로 추정하지 마세요.
