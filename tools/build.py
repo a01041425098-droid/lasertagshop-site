@@ -464,7 +464,7 @@ def safe_cards():
 def build_home():
     depth = 0
     best = [BY["brx-battery"], BY["smart-grenade"], BY["phone-pouch"], BY["peq-battery-case"]]
-    new = [BY["game-scoreboard"], BY["safety-vest"], BY["folding-wagon"], BY["dry-bag"]]
+    new = [BY["referee-whistle"], BY["water-bottle"], BY["folding-mat"], BY["portable-light-stand"]]
     cat_cards = "\n".join(cat_card(c, depth) for c in CATS)
     best_cards = "\n".join(pcard(p, depth) for p in best)
     new_cards = "\n".join(pcard(p, depth) for p in new)
@@ -561,7 +561,7 @@ def build_home():
 <section class="sec sec-tight" id="new">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">새로 올린 품목</p><h2>새로 올린 품목</h2><p class="sub">2026-12-30에 30종을 더 올렸습니다(누적 {len(PRODUCTS)}종). 가격과 재고는 확인 후 안내드립니다.</p></div>
+      <div><p class="eyebrow">새로 올린 품목</p><h2>새로 올린 품목</h2><p class="sub">2026-12-31에 30종을 더 올렸습니다(누적 {len(PRODUCTS)}종). 가격과 재고는 확인 후 안내드립니다.</p></div>
       <a class="sec-more" href="shop/index.html">전체상품 →</a>
     </div>
     <div class="pgrid">
