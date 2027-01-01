@@ -9,7 +9,7 @@
 - 전화: 1522-1506
 - 이메일: a01041425098@gmail.com
 - 상태: 비공개 미리보기 (noindex, robots Disallow: /)
-- 가격 원칙: 원가·관세·부가세·배송비 확인 전에는 판매가를 표시하지 않음(‘가격 문의’). 원천사 공개 참고가만 USD로 병기.
+- 가격 원칙: 품목·수량·사양 확인 전에는 판매가를 표시하지 않음(‘가격 문의’). 가격은 별도 견적 문의로 안내.
 
 ## 카테고리
 - 레이저태그 장비 (19종): https://a01041425098-droid.github.io/lasertagshop-site/c/equipment.html — 태그 장비·조끼·헤드밴드·마커·헤드랜턴·무전기·타이머·워터저그·캡라이트·미니 선풍기·스톱워치·팀 저지·반바지
@@ -20,17 +20,17 @@
 - 표적기·케이스 (29종): https://a01041425098-droid.github.io/lasertagshop-site/c/optics.html — PEQ 배터리케이스·레일 커버·하드케이스·표적·행사 비품·장비 카트·타프·배너·파라솔·분리수거함·테이블보·로프 스탠드·텐트 팩·수납 상자
 
 ## 상품 목록 (가격 미정 · 가격 문의)
-- BRX 태그 소총 [레이저태그 장비] — 가격 문의 / 원천사 공개 참고가 US$399.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/brx-tag-rifle.html
+- BRX 태그 소총 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/brx-tag-rifle.html
 - 전술 조끼 (센서 베스트) [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/tactical-vest.html
 - 헤드밴드 센서 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/headband-sensor.html
 - 거점 마커 (비콘) [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/base-marker.html
-- BRX 충전 배터리 [배터리·소모품] — 가격 문의 · KC 확인 중 / 원천사 공개 참고가 US$39.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/brx-battery.html
-- 그립 커버 [배터리·소모품] — 가격 문의 / 원천사 공개 참고가 US$11.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/grip-cover.html
-- 배럴팁 커버 [배터리·소모품] — 가격 문의 / 원천사 공개 참고가 US$11.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/barrel-tip-cover.html
-- QR 코드·리스폰 세트 [배터리·소모품] — 가격 문의 / 원천사 공개 참고가 US$39.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/qr-respawn-set.html
-- 스마트 수류탄 [게임 확장] — 가격 문의 / 원천사 공개 참고가 US$179.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/smart-grenade.html
-- 반사경 레드닷 사이트 [게임 확장] — 법규 확인 후 등록 / 원천사 공개 참고가 US$64.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/reflex-red-dot.html
-- 폰 브래킷 [게임 확장] — 가격 문의 / 원천사 공개 참고가 US$34.99 — https://a01041425098-droid.github.io/lasertagshop-site/p/phone-bracket.html
+- BRX 충전 배터리 [배터리·소모품] — 가격 문의 · KC 확인 중 — https://a01041425098-droid.github.io/lasertagshop-site/p/brx-battery.html
+- 그립 커버 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/grip-cover.html
+- 배럴팁 커버 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/barrel-tip-cover.html
+- QR 코드·리스폰 세트 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/qr-respawn-set.html
+- 스마트 수류탄 [게임 확장] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/smart-grenade.html
+- 반사경 레드닷 사이트 [게임 확장] — 법규 확인 후 등록 — https://a01041425098-droid.github.io/lasertagshop-site/p/reflex-red-dot.html
+- 폰 브래킷 [게임 확장] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/phone-bracket.html
 - 택티컬 휴대폰 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/phone-pouch.html
 - 덤프 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/dump-pouch.html
 - 폼패드 물병 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/bottle-pouch.html
@@ -192,7 +192,7 @@
 
 ## 자주 묻는 질문
 - Q: 가격이 왜 ‘가격 문의’로 되어 있나요?
-  A: 원천사 공급 단가와 국내 관세·부가세·배송비를 확인한 뒤에만 판매가를 표시합니다. 확인 전 숫자는 적지 않습니다. 상품 페이지의 ‘이메일로 가격 문의’나 1522-1506으로 품목·수량을 보내주시면 확인 후 회신드립니다.
+  A: 국내 판매가는 품목·수량·사양을 확인한 뒤 별도 견적 문의로 안내합니다. 확인 전 숫자는 적지 않습니다. 상품 페이지의 ‘이메일로 가격 문의’나 1522-1506으로 품목·수량을 보내주시면 확인 후 회신드립니다.
 - Q: 지금 주문할 수 있나요?
   A: 이 화면은 비공개 미리보기입니다. 상품과 가격이 확정되면 주문 기능을 엽니다.
 - Q: 레이저태그 액세서리는 합법인가요?

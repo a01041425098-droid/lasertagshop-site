@@ -101,7 +101,7 @@ HERO_SLOT = ("hero-arena.webp", "대전 오월드점 야외 경기장 단체전"
 
 HOME_FAQ = [
     ("가격이 왜 ‘가격 문의’로 되어 있나요?",
-     "원천사 공급 단가와 국내 관세·부가세·배송비를 확인한 뒤에만 판매가를 표시합니다. 확인 전 숫자는 적지 않습니다. 상품 페이지의 ‘이메일로 가격 문의’나 1522-1506으로 품목·수량을 보내주시면 확인 후 회신드립니다."),
+     "국내 판매가는 품목·수량·사양을 확인한 뒤 별도 견적 문의로 안내합니다. 확인 전 숫자는 적지 않습니다. 상품 페이지의 ‘이메일로 가격 문의’나 1522-1506으로 품목·수량을 보내주시면 확인 후 회신드립니다."),
     ("지금 주문할 수 있나요?",
      "이 화면은 비공개 미리보기입니다. 상품과 가격이 확정되면 주문 기능을 엽니다."),
     ("레이저태그 액세서리는 합법인가요?",
@@ -336,7 +336,7 @@ def footer(depth):
         <p>{COMPANY}<br>{ADDR}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
       </div>
     </div>
-    <p class="foot-biz"><b>사업자 정보</b> — {COMPANY} · 대표 김대현 · 사업자등록번호 314-81-99639 · 통신판매업 신고번호 [확인 후 기입] · {ADDR} · {TEL} · {EMAIL}</p>
+    <p class="foot-biz"><b>사업자 정보</b> — {COMPANY} · 대표 김대현 · 사업자등록번호 314-81-99639 · 통신판매업 신고 준비 중 · {ADDR} · {TEL} · {EMAIL}</p>
     <p class="foot-note">미리보기 중입니다 — 상품·가격이 확정되기 전에는 검색 노출과 외부 홍보를 하지 않습니다. 모든 상품 이미지는 대표 이미지(참고용)이며, 실제 납품 사양은 견적 시 실물로 확인합니다.</p>
     <div class="foot-bottom"><span>© 2026 {COMPANY} · {SITE_NAME}</span><span>가격 문의 · 공동구매 · 도매 · 입점</span></div>
   </div>
@@ -373,7 +373,7 @@ def save(path, content):
 
 # ----------------------------------------------------------------------------- components
 def pcard(p, depth):
-    ref = ("원천사 참고가 US$" + p["usd"] + " · 판매가 아님") if p["usd"] else "공급가 확인 중"
+    ref = "별도 견적 문의"
     hay = " ".join([p["name"], p["sub"], p["brand"], CAT[p["cat"]]["name"], " ".join(p.get("keywords", []))])
     pf, pdim, palt = pimg(p)
     return f'''<article class="pc" data-cat="{p["cat"]}" data-q="{e(hay)}">
@@ -775,8 +775,7 @@ def build_product(p):
     mlink = mailto(subj, ibody)
     checks = "".join(f'<tr><th scope="row">{e(k)}</th><td>{e(v)}</td></tr>' for k, v in p["checks"])
     pts = "".join(f"<li>{e(x)}</li>" for x in p["points"])
-    ref_line = (f'원천사 공개 참고가 <b>US${e(p["usd"])}</b> · 2026-12-29 조회 · 국내 판매가 아님' if p["usd"]
-                else "원천사 공급가 확인 중 · 국내 판매가 미정")
+    ref_line = "별도 견적 문의 · 수량·사양 확인 후 안내"
     rel = [x for x in PRODUCTS if x["cat"] == p["cat"] and x["slug"] != p["slug"]][:4]
     if len(rel) < 4:
         rel += [x for x in PRODUCTS if x["cat"] != p["cat"] and x["slug"] != p["slug"]][: 4 - len(rel)]
@@ -865,7 +864,8 @@ def build_product(p):
                    "availability": "https://schema.org/PreOrder", "priceCurrency": "KRW", "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "KRW", "valueAddedTaxIncluded": True}},
         "additionalProperty": [
             {"@type": "PropertyValue", "name": "판매가", "value": p["price"]},
-        ] + ([{"@type": "PropertyValue", "name": "원천사 공개 참고가(USD)", "value": "US$" + p["usd"]}] if p["usd"] else []),
+            {"@type": "PropertyValue", "name": "가격 안내", "value": "별도 견적 문의"},
+        ],
     }
     pd = {k: v for k, v in pd.items() if v is not None}
     nodes = [breadcrumb([("홈", "index.html"), ("전체상품", "shop/index.html"), (c["name"], "c/" + c["slug"] + ".html"), (p["name"], "p/" + p["slug"] + ".html")]), pd]
@@ -1241,7 +1241,7 @@ def build_llms():
     lines.append(f"- 전화: {TEL}")
     lines.append(f"- 이메일: {EMAIL}")
     lines.append("- 상태: 비공개 미리보기 (noindex, robots Disallow: /)")
-    lines.append("- 가격 원칙: 원가·관세·부가세·배송비 확인 전에는 판매가를 표시하지 않음(‘가격 문의’). 원천사 공개 참고가만 USD로 병기.")
+    lines.append("- 가격 원칙: 품목·수량·사양 확인 전에는 판매가를 표시하지 않음(‘가격 문의’). 가격은 별도 견적 문의로 안내.")
     lines.append("")
     lines.append("## 카테고리")
     for c in CATS:
@@ -1250,8 +1250,7 @@ def build_llms():
     lines.append("")
     lines.append("## 상품 목록 (가격 미정 · 가격 문의)")
     for p in PRODUCTS:
-        usd = f" / 원천사 공개 참고가 US${p['usd']}" if p["usd"] else ""
-        lines.append(f"- {p['name']} [{CAT[p['cat']]['name']}] — {p['price']}{usd} — {BASE}p/{p['slug']}.html")
+        lines.append(f"- {p['name']} [{CAT[p['cat']]['name']}] — {p['price']} — {BASE}p/{p['slug']}.html")
     lines.append("")
     lines.append("## 가이드")
     for g in GUIDES:
