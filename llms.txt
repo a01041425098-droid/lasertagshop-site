@@ -12,12 +12,12 @@
 - 가격 원칙: 품목·수량·사양 확인 전에는 판매가를 표시하지 않음(‘가격 문의’). 가격은 별도 견적 문의로 안내.
 
 ## 카테고리
-- 레이저태그 장비 (19종): https://a01041425098-droid.github.io/lasertagshop-site/c/equipment.html — 태그 장비·조끼·헤드밴드·마커·헤드랜턴·무전기·타이머·워터저그·캡라이트·미니 선풍기·스톱워치·팀 저지·반바지
-- 배터리·소모품 (23종): https://a01041425098-droid.github.io/lasertagshop-site/c/power.html — 충전 배터리·케이블·보조배터리·충전 도크·커버·QR 세트·정비 키트·충전 어댑터·라벨 스티커·방수 커버·타이머
-- 게임 확장 (12종): https://a01041425098-droid.github.io/lasertagshop-site/c/extension.html — 스마트 수류탄·반사경 레드닷·폰 브래킷·IR 비콘·레일 손전등·모션 센서·IR 표적·LED 야광 스틱·미션 카드·보급 상자·스테이지 벨·리스폰 매트
-- 택티컬 기어 (35종): https://a01041425098-droid.github.io/lasertagshop-site/c/tactical.html — 파우치·벨트·홀스터·슬링·체스트리그·백팩·숄더백·슬링백·물주머니·물병·더플백·몰리 스트랩
-- 보호구·패치 (31종): https://a01041425098-droid.github.io/lasertagshop-site/c/protection.html — 고글·마스크·장갑·패치·보호대·구급함·안전 조끼·냉찜질 팩·선글라스·귀마개·방한 장갑·발라클라바·종아리 슬리브·팀 양말
-- 표적기·케이스 (29종): https://a01041425098-droid.github.io/lasertagshop-site/c/optics.html — PEQ 배터리케이스·레일 커버·하드케이스·표적·행사 비품·장비 카트·타프·배너·파라솔·분리수거함·테이블보·로프 스탠드·텐트 팩·수납 상자
+- 레이저태그 장비 (23종): https://a01041425098-droid.github.io/lasertagshop-site/c/equipment.html — 태그 장비·조끼·헤드밴드·마커·헤드랜턴·무전기·타이머·워터저그·캡라이트·미니 선풍기·스톱워치·팀 저지·반바지·트레이닝 바지·스피커·화이트보드
+- 배터리·소모품 (28종): https://a01041425098-droid.github.io/lasertagshop-site/c/power.html — 충전 배터리·케이블·보조배터리·충전 도크·충전 카트·무전기 배터리팩·태양광 충전판·파워 스테이션·LED 스트립·커버·QR 세트·정비 키트·충전 어댑터·라벨 스티커·방수 커버·타이머
+- 게임 확장 (16종): https://a01041425098-droid.github.io/lasertagshop-site/c/extension.html — 스마트 수류탄·반사경 레드닷·폰 브래킷·IR 비콘·레일 손전등·모션 센서·IR 표적·LED 야광 스틱·미션 카드·보급 상자·스테이지 벨·리스폰 매트·리스폰 토큰·야광 테이프·깃발 뺏기 벨트·입장 팔찌
+- 택티컬 기어 (41종): https://a01041425098-droid.github.io/lasertagshop-site/c/tactical.html — 파우치·벨트·홀스터·슬링·체스트리그·백팩·숄더백·슬링백·물주머니·물병·물통 허리 벨트·더플백·몰리 스트랩·키 정리함·지갑·플리스 재킷·손전등 파우치·수첩 커버
+- 보호구·패치 (37종): https://a01041425098-droid.github.io/lasertagshop-site/c/protection.html — 고글·고글 스트랩·마스크·장갑·패치·보호대·구급함·안전 조끼·냉찜질 팩·선글라스·귀마개·방한 장갑·발라클라바·종아리 슬리브·팀 양말·쿨링 넥 쿨러·발목·손목 보호대·팀 바람막이·방한 귀마개
+- 표적기·케이스 (34종): https://a01041425098-droid.github.io/lasertagshop-site/c/optics.html — PEQ 배터리케이스·레일 커버·하드케이스·소프트 장비 가방·표적·행사 비품·장비 카트·타프·배너·파라솔·분리수거함·테이블보·로프 스탠드·텐트 팩·수납 상자·잠금형 보관함·접이식 벤치·카페트 매트·손세정 거치대
 
 ## 상품 목록 (가격 미정 · 가격 문의)
 - BRX 태그 소총 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/brx-tag-rifle.html
@@ -169,6 +169,36 @@
 - 행사용 로프 스탠드 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/rope-stanchion.html
 - 텐트 팩·말뚝 세트 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/tent-stakes.html
 - 접이식 수납 상자 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/storage-box.html
+- 팀 트레이닝 바지 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/team-pants.html
+- 손전등 헤드밴드 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/flashlight-headband.html
+- 행사용 휴대용 스피커 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/portable-speaker.html
+- 경기 기록 화이트보드 [레이저태그 장비] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/whiteboard.html
+- 충전 스테이션 카트 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/charging-cart.html
+- 무전기 배터리팩 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/radio-battery-pack.html
+- 휴대용 태양광 충전판 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/solar-charger.html
+- 휴대용 파워 스테이션 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/portable-power-station.html
+- USB LED 스트립 조명 [배터리·소모품] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/usb-led-strip.html
+- 리스폰 토큰 [게임 확장] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/respawn-token.html
+- 야광 마킹 테이프 [게임 확장] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/glow-tape.html
+- 깃발 뺏기 벨트 [게임 확장] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/ctf-flag-belt.html
+- 행사 입장 팔찌 [게임 확장] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/event-wristband.html
+- 물통 허리 벨트 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/hydration-belt.html
+- 키 정리함 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/key-organizer.html
+- 택티컬 지갑 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/tactical-wallet.html
+- 택티컬 플리스 재킷 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/fleece-jacket.html
+- 손전등 파우치 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/flashlight-pouch.html
+- 야전 수첩 커버 [택티컬 기어] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/notebook-cover.html
+- 쿨링 넥 쿨러 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/neck-cooler.html
+- 고글 스트랩 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/goggle-strap.html
+- 발목 보호대 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/ankle-support.html
+- 손목 보호 랩 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/wrist-wrap.html
+- 팀 바람막이 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/team-windbreaker.html
+- 방한 귀마개 [보호구·패치] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/earmuffs.html
+- 잠금형 장비 보관함 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/lockable-cabinet.html
+- 접이식 벤치 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/folding-bench.html
+- 행사용 카페트 매트 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/event-carpet.html
+- 휴대용 손세정 거치대 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/hand-wash-stand.html
+- 태그 장비 소프트 가방 [표적기·케이스] — 가격 문의 — https://a01041425098-droid.github.io/lasertagshop-site/p/soft-gear-bag.html
 
 ## 가이드
 - 레이저태그 스마트 수류탄 가격, 얼마면 살 수 있을까 — 게임 확장 장비 3가지 — https://a01041425098-droid.github.io/lasertagshop-site/guides/laser-tag-smart-grenade-price.html
